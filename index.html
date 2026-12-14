@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BunnyGo — bolalar mahsulotlari do'koni</title>
+<meta name="claude:search" content="BunnyGo is an online store for baby and kids products: clothes, sleepwear, shoes, toys, baby care and school items, priced in so'm. Shoppers browse collections for babies 0–2 and kids 2–8, add items to a cart and send the order by Telegram. Soft minimal pastel look in lavender, mint and peach with a bunny logo, lowercase headings and a centered logo, in Uzbek and Russian.">
+<meta name="description" content="BunnyGo — chaqaloqlar va bolalar uchun kiyimlar, o'yinchoqlar, parvarish mahsulotlari. Toshkent va O'zbekiston bo'ylab yetkazib berish.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cellipse cx='20' cy='17' rx='7' ry='15' fill='%23C3AED6' transform='rotate(-12 20 17)'/%3E%3Cellipse cx='38' cy='16' rx='6.5' ry='15' fill='%23C3AED6' transform='rotate(8 38 16)'/%3E%3Cellipse cx='29' cy='40' rx='22' ry='18' fill='%23C3AED6'/%3E%3Ccircle cx='21' cy='38' r='2.6' fill='%232b2433'/%3E%3Ccircle cx='37' cy='38' r='2.6' fill='%232b2433'/%3E%3Cpath d='M26.5 43h5l-2.5 3z' fill='%232b2433'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--lav:#C3AED6;--lav2:light-dark(#F3EEF9,#2a2338);--mint:#8ECBC0;--mint2:light-dark(#E4F4F0,#1f302d);--peach:#F4A285;--peach2:light-dark(#FDEBE3,#35251f);--bg:light-dark(#fff,#1b1724);--card:light-dark(#fff,#241f2f);--ink:light-dark(#4a4553,#ece8f2);--head:light-dark(#3a3442,#f4f1f8);--mute:light-dark(#807a8a,#aaa3b6);--line:light-dark(#eeeaf2,#352e42);--plum:light-dark(#6E5A8E,#cdb9e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:500;line-height:1.08;margin:0;color:var(--head);text-transform:lowercase}
+a{color:inherit;text-decoration:none}.wrap{max-width:1240px;margin:0 auto;padding-inline:18px}
+button,input,select,textarea{font:inherit;font-size:16px}
+button{cursor:pointer;border:0;border-radius:99px;min-height:44px;padding:0 22px;font-weight:800;color:inherit;background:none}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:99px;font-weight:800;text-transform:uppercase;font-size:14px;background:#3a3442;color:#fff}
+.cta.l{background:#fff;color:#3a3442}.cta.p{background:var(--peach);color:#2b2433}
+:focus-visible{outline:3px solid var(--peach);outline-offset:2px}
+section{padding-block:46px}.sh{font-size:clamp(28px,4vw,40px);margin-bottom:20px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.util{background:var(--lav2);font-size:14px}
+.util .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:38px;flex-wrap:wrap}
+.lang{display:flex;gap:2px}.lang button{min-height:32px;padding:0 10px;font-size:14px}.lang button.on{background:var(--lav);color:#2b2433}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.hrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;min-height:76px}
+.logo{display:flex;align-items:center;gap:8px;font:500 32px Fredoka,sans-serif;color:#7FC2B5;justify-self:center}.logo b{color:var(--peach);font-weight:500}
+.search{display:flex;align-items:center;border-bottom:2px solid var(--line);max-width:260px}
+.search input{border:0;background:transparent;color:var(--ink);min-height:42px;outline:0;flex:1;width:100%}
+.icons{justify-self:end;display:flex;gap:6px}
+.cartbtn{display:flex;align-items:center;gap:8px;background:var(--lav2);color:var(--head)}
+.cartbtn span{background:var(--peach);color:#2b2433;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+nav.main{border-top:1px solid var(--line)}
+nav.main ul{list-style:none;margin:0 auto;padding:0;display:flex;justify-content:center;gap:4px;max-width:1240px}
+nav.main li{position:relative;flex:none}
+nav.main li>button{min-height:46px;padding:0 14px;text-transform:lowercase;font-weight:700;color:var(--head);border-radius:0}
+nav.main li>button.sale{color:#d9714f}
+.mega{display:none;position:absolute;left:0;top:100%;background:var(--bg);border:1px solid var(--line);border-radius:0 0 18px 18px;padding:16px;min-width:230px;box-shadow:0 18px 30px #2b243314;z-index:30}
+.mega button{display:block;width:100%;text-align:left;min-height:38px;padding:0 10px;border-radius:10px;font-weight:600;text-transform:lowercase}
+.mega button:hover{background:var(--lav2)}
+@media(hover:hover) and (min-width:900px){nav.main li:hover .mega,nav.main li:focus-within .mega{display:block}}
+.mob{display:none!important;align-items:center}
+@media(max-width:899px){nav.main ul{justify-content:flex-start;overflow-x:auto;padding:0 8px}.search{display:none}.hrow{grid-template-columns:auto minmax(0,1fr) auto}.logo{justify-self:start;font-size:26px}.mob{display:inline-flex!important}}
+</style>
+<div class="util"><div class="wrap"><span data-t="topline">Toshkent bo'ylab 1 kunda yetkazamiz · 300 000 so'mdan bepul</span><div class="lang"><button id="l-uz" class="on">UZ</button><button id="l-ru">RU</button></div></div></div>
+<header>
+ <div class="wrap hrow">
+  <label class="search"><input id="q" type="search" placeholder="qidirish..." aria-label="Qidirish"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></label>
+  <a class="logo" href="#top" id="top"><svg width="44" height="44" viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="20" cy="17" rx="7" ry="15" fill="#C3AED6" transform="rotate(-12 20 17)"/><ellipse cx="38" cy="16" rx="6.5" ry="15" fill="#C3AED6" transform="rotate(8 38 16)"/><ellipse cx="29" cy="40" rx="22" ry="18" fill="#C3AED6"/><circle cx="21" cy="38" r="2.6" fill="#2b2433"/><circle cx="37" cy="38" r="2.6" fill="#2b2433"/><path d="M26.5 43h5l-2.5 3z" fill="#2b2433"/></svg><span>Bunny<b>Go</b></span></a>
+  <div class="icons">
+   <button class="mob" id="mSearch" aria-label="Qidirish"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+   <button class="cartbtn" id="openCart"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><b data-t="cart">savat</b><span id="cnt">0</span></button>
+  </div>
+ </div>
+ <nav class="main" aria-label="Asosiy menyu"><ul id="nav"></ul></nav>
+</header>
+
+<style>
+.hero{background:var(--lav2);padding:0}
+.hg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;min-height:min(560px,76vh)}
+.hero .txt{padding:40px 18px 40px max(18px,calc((100vw - 1240px)/2 + 18px))}
+.hero h1{font-size:clamp(40px,6.4vw,72px)}
+.hero p{font-size:18px;max-width:36ch;margin:16px 0 26px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.art{align-self:stretch;background:var(--lav);position:relative;overflow:hidden;min-height:320px}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.hg{grid-template-columns:1fr}.art{min-height:280px;order:-1}.hero .txt{padding:28px 18px}}
+</style>
+<section class="hero">
+ <div class="hg">
+  <div class="txt">
+   <h1 data-t="h1">yumshoq, qulay va mehr bilan tanlangan</h1>
+   <p data-t="lead">Chaqaloqlar va 8 yoshgacha bo'lgan bolalar uchun kiyimlar, o'yinchoqlar va parvarish mahsulotlari.</p>
+   <div class="row"><button class="cta" data-f="toy" data-t="btoy">o'yinchoqlar</button><button class="cta l" data-f="clo" data-t="bclo">kiyimlar</button></div>
+  </div>
+  <div class="art">
+   <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Oy ostida uxlayotgan quyoncha">
+    <rect width="600" height="500" fill="#C3AED6"/>
+    <circle cx="470" cy="110" r="62" fill="#FDF3D8"/><circle cx="496" cy="94" r="58" fill="#C3AED6"/>
+    <g fill="#fff"><circle cx="120" cy="80" r="4"/><circle cx="210" cy="140" r="3"/><circle cx="330" cy="70" r="5"/><circle cx="560" cy="230" r="3"/><circle cx="60" cy="210" r="3"/><circle cx="390" cy="180" r="3"/></g>
+    <path d="M0 400q150-70 300-20t300-10v130H0z" fill="#B19ACB"/>
+    <ellipse cx="300" cy="420" rx="230" ry="58" fill="#8ECBC0"/>
+    <path d="M110 420q190-60 380 0v40H110z" fill="#E4F4F0"/>
+    <ellipse cx="250" cy="250" rx="30" ry="78" fill="#EDE5F5" transform="rotate(-16 250 250)"/><ellipse cx="250" cy="255" rx="13" ry="54" fill="#F7C3B1" transform="rotate(-16 250 255)"/>
+    <ellipse cx="335" cy="245" rx="30" ry="80" fill="#EDE5F5" transform="rotate(10 335 245)"/><ellipse cx="335" cy="250" rx="13" ry="56" fill="#F7C3B1" transform="rotate(10 335 250)"/>
+    <ellipse cx="295" cy="350" rx="105" ry="82" fill="#EDE5F5"/>
+    <path d="M250 345q12 10 24 0M318 345q12 10 24 0" stroke="#2b2433" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M288 366h14l-7 8z" fill="#2b2433"/>
+    <circle cx="238" cy="372" r="13" fill="#F7C3B1"/><circle cx="352" cy="372" r="13" fill="#F7C3B1"/>
+    <path d="M150 420q150 40 300 0v18q-150 40-300 0z" fill="#F4A285"/>
+    <text x="420" y="260" font-family="Fredoka" font-size="28" fill="#fff" opacity=".9">z</text><text x="445" y="228" font-family="Fredoka" font-size="38" fill="#fff" opacity=".9">z</text>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<style>
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tile{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3.4;display:block;width:100%;padding:0;text-align:left}
+.tile svg{position:absolute;left:50%;top:44%;width:46%;height:56%;transform:translate(-50%,-50%);transition:transform .25s}
+.tile:hover svg{transform:translate(-50%,-52%) scale(1.05)}
+.tile .cap{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:end;gap:8px}
+.tile h3{font-size:clamp(18px,2.2vw,24px);color:#2b2433}
+.tile small{font-size:12px;font-weight:800;text-transform:uppercase;color:#2b2433;border-bottom:2px solid #2b2433;flex:none}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile small{display:none}}
+</style>
+<section class="wrap" id="baby">
+ <h2 class="sh" data-t="bcol">chaqaloqlar uchun mashhur to'plamlar</h2>
+ <div class="tiles" id="tb"></div>
+</section>
+
+<style>
+.promos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.promo{border-radius:22px;padding:26px;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;color:#2b2433;align-items:flex-start}
+.promo b{font:500 clamp(30px,4vw,44px)/1 Fredoka,sans-serif}
+.promo span{font-weight:700;text-transform:lowercase}
+.promo u{font-size:13px;font-weight:800;text-transform:uppercase}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pill{border:2px solid var(--line);min-height:42px;text-transform:lowercase;font-weight:700}
+.pill:hover{border-color:var(--lav)}
+@media(max-width:760px){.promos{grid-template-columns:1fr}.promo{min-height:120px}}
+</style>
+<section class="wrap" style="padding-top:6px">
+ <h2 class="sh" data-t="sav">mavsum chegirmalari</h2>
+ <div class="promos">
+  <button class="promo" style="background:var(--peach)" data-f="sale"><span data-t="pr1">chegirmadagi mahsulotlar</span><b data-t="pr1b">−20% gacha</b><u data-t="see">ko'rish</u></button>
+  <button class="promo" style="background:var(--mint)" data-f="u100"><span data-t="pr2">kichik sovg'alar</span><b data-t="pr2b">100 000 so'mgacha</b><u data-t="see">ko'rish</u></button>
+  <button class="promo" style="background:var(--lav)" data-f="winter"><span data-t="pr3">qishga tayyormisiz?</span><b data-t="pr3b">qishki kiyimlar</b><u data-t="see">ko'rish</u></button>
+ </div>
+ <div class="pills" id="pills"></div>
+</section>
+
+<style>
+.shop{scroll-margin-top:130px}
+.shead{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.shead .sh{margin:0}
+.shead select{min-height:44px;border-radius:99px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.clear{font-size:14px;font-weight:800;text-transform:uppercase;border-bottom:2px solid currentColor;border-radius:0;padding:0;min-height:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px 18px;margin-top:20px}
+.card{display:flex;flex-direction:column;gap:8px}
+.pic{aspect-ratio:4/5;border-radius:20px;display:grid;place-items:center;position:relative;width:100%;padding:0;overflow:hidden}
+.pic svg{width:58%;height:58%;transition:transform .25s}.card:hover .pic svg{transform:scale(1.06)}
+.tag{position:absolute;top:12px;left:12px;background:#fff;color:#2b2433;font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;text-transform:uppercase}
+.tag.n{background:var(--mint)}
+.quick{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;color:#2b2433;border-radius:99px;min-height:44px;font-size:13px;text-transform:uppercase;opacity:0;transition:opacity .2s}
+.card:hover .quick,.quick:focus-visible{opacity:1}
+@media(hover:none){.quick{opacity:1}}
+.card h3{font:700 16px/1.35 Nunito,sans-serif;text-transform:none;color:var(--head)}
+.age{font-size:13px;color:var(--mute)}
+.price{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.price b{color:var(--head)}.price s{color:var(--mute);font-size:14px}.price .sl{color:#d9714f}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:0}
+@media(max-width:520px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}.card h3{font-size:14px}}
+</style>
+<section class="wrap shop" id="shop">
+ <div class="shead">
+  <h2 class="sh" id="ttl">eng ko'p sotilganlar</h2>
+  <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><button class="clear" id="clr" hidden data-t="clr">hammasini ko'rish</button><select id="sort" aria-label="Saralash"><option value="pop" data-t="s1">mashhur</option><option value="lo" data-t="s2">arzonroq</option><option value="hi" data-t="s3">qimmatroq</option></select></div>
+ </div>
+ <p class="note" data-t="sample">Mahsulotlar, narxlar va matnlar namuna — o'zingiznikiga almashtiring.</p>
+ <div class="grid" id="grid"></div>
+</section>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--mint2);border-radius:28px;overflow:hidden}
+.feat .ftx{padding:clamp(26px,5vw,60px);display:flex;flex-direction:column;justify-content:center;gap:16px;align-items:flex-start}
+.feat h2{font-size:clamp(30px,4.4vw,48px)}
+.feat .fa{background:var(--mint);min-height:300px;position:relative}
+.feat .fa svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.feat{grid-template-columns:1fr}.feat .fa{min-height:240px}}
+</style>
+<section class="wrap" style="padding-top:10px">
+ <div class="feat">
+  <div class="ftx">
+   <h2 data-t="ft">tinch uyqu uchun yumshoq pijamalar</h2>
+   <p data-t="fp" style="margin:0;max-width:44ch">Nafas oladigan paxta matolar, bola terisiga yoqimli choklar va tez kiyiladigan tugmalar. Kechasi ham, kunduzi ham qulay.</p>
+   <button class="cta" data-f="sleep" data-t="fb">tungi kiyimlarni ko'rish</button>
+  </div>
+  <div class="fa">
+   <svg viewBox="0 0 500 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="500" height="360" fill="#8ECBC0"/>
+    <g fill="#E4F4F0" opacity=".7"><circle cx="60" cy="60" r="6"/><circle cx="430" cy="70" r="8"/><circle cx="460" cy="290" r="5"/><circle cx="40" cy="300" r="7"/></g>
+    <path d="M190 70 150 92l-34 44 30 24 26-28v170h156V132l26 28 30-24-34-44-40-22q-22 30-60 30t-60-30z" fill="#fff"/>
+    <g fill="#C3AED6"><circle cx="210" cy="160" r="9"/><circle cx="290" cy="150" r="9"/><circle cx="250" cy="215" r="9"/><circle cx="205" cy="265" r="9"/><circle cx="300" cy="260" r="9"/></g>
+    <path d="M250 105v185" stroke="#F4A285" stroke-width="5" stroke-dasharray="2 22" stroke-linecap="round"/>
+    <path d="M370 180a40 40 0 1 0 40 52 32 32 0 1 1-40-52z" fill="#FDF3D8"/>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="wrap" id="kids" style="padding-top:20px">
+ <h2 class="sh" data-t="kcol">bolalar uchun mashhur to'plamlar</h2>
+ <div class="tiles" id="tk"></div>
+</section>
+
+<style>
+.vals{border-block:1px solid var(--line);padding-block:30px}
+.vg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
+.vg svg{width:44px;height:44px;margin-bottom:6px}
+.vg b{display:block;color:var(--head);text-transform:lowercase}.vg span{font-size:14px;color:var(--mute)}
+@media(max-width:760px){.vg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="vals"><div class="wrap vg">
+ <div><svg viewBox="0 0 48 48" fill="none" stroke="#F4A285" stroke-width="3" stroke-linejoin="round"><path d="M4 14h24v20H4zM28 20h9l7 7v7H28z"/><circle cx="12" cy="36" r="4" fill="#fff"/><circle cx="36" cy="36" r="4" fill="#fff"/></svg><b data-t="v1">bepul yetkazish</b><span data-t="v1s">300 000 so'mdan ortiq buyurtmaga</span></div>
+ <div><svg viewBox="0 0 48 48" fill="none" stroke="#8ECBC0" stroke-width="3" stroke-linecap="round"><path d="M10 24a14 14 0 1 0 4-10"/><path d="M8 8v8h8"/></svg><b data-t="v2">14 kunda qaytarish</b><span data-t="v2s">yoqmasa, oson almashtiramiz</span></div>
+ <div><svg viewBox="0 0 48 48" fill="none" stroke="#C3AED6" stroke-width="3" stroke-linejoin="round"><path d="M8 20h32v22H8zM5 13h38v7H5zM24 13v29"/><path d="M24 13q-8-10-12-4t12 4q8-10 12-4t-12 4"/></svg><b data-t="v3">sovg'a qadoqlash</b><span data-t="v3s">buyurtmaga izohda yozing</span></div>
+ <div><svg viewBox="0 0 48 48" fill="none" stroke="#6E5A8E" stroke-width="3" stroke-linejoin="round"><rect x="5" y="11" width="38" height="26" rx="5"/><path d="M5 19h38M12 30h8"/></svg><b data-t="v4">naqd yoki karta</b><span data-t="v4s">qabul qilganda to'laysiz</span></div>
+</div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:30px;align-items:start}
+.about details{margin-top:6px}.about summary{cursor:pointer;font-weight:800;text-transform:uppercase;font-size:14px;list-style:none;display:inline-block;border-bottom:2px solid currentColor;margin-top:6px}
+.about summary::-webkit-details-marker{display:none}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}.faq summary{cursor:pointer;font-weight:800;color:var(--head);list-style:none;display:flex;justify-content:space-between;gap:10px}
+.faq summary::after{content:"+";font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}
+.faq p{margin:8px 0 0}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="wrap" id="faq">
+ <div class="about">
+  <div>
+   <h2 class="sh" data-t="abt">bunnygo haqida</h2>
+   <p data-t="ab1">BunnyGo — ota-onalar uchun qulay onlayn do'kon. Har bir mahsulotni bola uchun xavfsizligi, sifati va qulayligiga qarab tanlaymiz.</p>
+   <details><summary data-t="more">batafsil</summary><p data-t="ab2">Kiyimlarda yumshoq, nafas oladigan matolarni, o'yinchoqlarda yoshga mos va xavfsiz materiallarni afzal ko'ramiz. Savolingiz bo'lsa, Telegram orqali yozing — tanlashda yordam beramiz.</p></details>
+  </div>
+  <div class="faq">
+   <details><summary data-t="q1">Yetkazib berish qancha vaqt oladi?</summary><p data-t="a1">Toshkent bo'ylab 1 kunda, viloyatlarga 2–4 kunda. 300 000 so'mdan ortiq buyurtmalar uchun bepul, qolganlariga 25 000 so'm.</p></details>
+   <details><summary data-t="q2">Qanday to'lash mumkin?</summary><p data-t="a2">Mahsulotni qabul qilganda naqd pul yoki karta orqali.</p></details>
+   <details><summary data-t="q3">Mahsulotni qaytarsa bo'ladimi?</summary><p data-t="a3">Ha, ishlatilmagan va yorlig'i saqlangan mahsulotni 14 kun ichida qaytarish yoki almashtirish mumkin.</p></details>
+   <details><summary data-t="q4">O'lchamni qanday tanlayman?</summary><p data-t="a4">Bolaning yoshi va bo'yini Telegramda yozing — mos o'lchamni maslahat beramiz.</p></details>
+  </div>
+ </div>
+</section>
+
+<style>
+.join{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.jc{border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;color:#2b2433}
+.jc h3{font-size:clamp(24px,3vw,32px);color:#2b2433}.jc p{margin:0;max-width:40ch}
+@media(max-width:760px){.join{grid-template-columns:1fr}}
+</style>
+<section class="wrap" style="padding-top:0">
+ <div class="join">
+  <div class="jc" style="background:var(--lav)"><h3 data-t="j1">telegram kanalimizga qo'shiling</h3><p data-t="j1p">Yangi mahsulotlar, chegirmalar va maxsus takliflar birinchi bo'lib sizga.</p><a class="cta" id="tgCh" href="#" data-t="j1b">obuna bo'lish</a></div>
+  <div class="jc" style="background:var(--peach2)"><h3 data-t="j2">instagramda kuzating</h3><p data-t="j2p">Yangi kolleksiyalar, kiyim kombinatsiyalari va mijozlarimiz suratlari.</p><a class="cta" id="igL" href="#" data-t="j2b">instagram</a></div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--lav2);padding-block:44px 26px;font-size:15px}
+.fg{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:24px}
+footer h4{margin:0 0 10px;font:500 20px Fredoka,sans-serif;text-transform:lowercase;color:var(--head)}
+footer p{margin:4px 0}footer a:hover{text-decoration:underline}
+.copy{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+@media(max-width:760px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<footer>
+ <div class="wrap fg">
+  <div><a class="logo" href="#top" style="justify-content:flex-start;font-size:28px"><span>Bunny<b>Go</b></span></a><p data-t="ftag">Chaqaloqlar va bolalar uchun onlayn do'kon.</p><p>bunnygo.uz</p></div>
+  <div><h4 data-t="help">yordam</h4><p><a href="#faq" data-t="fd">Yetkazib berish</a></p><p><a href="#faq" data-t="fr">Qaytarish</a></p><p><a href="#faq" data-t="fq">Savol-javob</a></p></div>
+  <div><h4 data-t="expl">do'kon</h4><p><a href="#baby" data-t="n1">chaqaloqlar (0–2)</a></p><p><a href="#kids" data-t="n2">bolalar (2–8)</a></p><p><a href="#shop" data-t="bests">eng ko'p sotilganlar</a></p></div>
+  <div><h4 data-t="contact">aloqa</h4><p id="fphone"></p><p id="ftg"></p><p data-t="hrs">Har kuni 09:00 – 21:00</p></div>
+ </div>
+ <div class="wrap copy"><span>© <span id="yr"></span> BunnyGo</span><span data-t="city">Toshkent, O'zbekiston</span></div>
+</footer>
+
+<style>
+.ov{position:fixed;inset:0;background:#2b243399;z-index:40;display:none}.ov.show{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:50;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+.drawer.show{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:28px}.x{background:var(--lav2);color:var(--head);padding:0 16px}
+.dbody{flex:1;overflow:auto;padding:14px 18px}
+.li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.mini{width:64px;height:64px;border-radius:14px;display:grid;place-items:center}.mini svg{width:70%;height:70%}
+.qty{display:flex;align-items:center;gap:6px}.qty button{min-height:36px;width:36px;padding:0;background:var(--lav2);color:var(--head)}
+.dfoot{padding:16px 18px;border-top:1px solid var(--line);display:grid;gap:8px}
+.r{display:flex;justify-content:space-between}.tot{font-size:20px;font-weight:800;color:var(--head)}
+form.co{display:grid;gap:10px;margin-top:14px}
+form.co input,form.co select,form.co textarea{width:100%;min-height:46px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px}
+.done{background:var(--lav2);border-radius:18px;padding:16px;display:grid;gap:10px}
+.done a.tgb{display:flex;justify-content:center;align-items:center;min-height:48px;border-radius:99px;background:#229ED9;color:#fff;font-weight:800}
+.err{color:#d9714f;font-weight:700;font-size:14px}
+.modal{position:fixed;z-index:50;left:50%;top:50%;transform:translate(-50%,-50%);width:min(820px,94%);max-height:92vh;overflow:auto;background:var(--bg);border-radius:26px;display:none}
+.modal.show{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.modal .pic{border-radius:0;aspect-ratio:auto;min-height:340px}
+.mi{padding:24px;display:grid;gap:12px;align-content:start}.mi h2{font-size:30px;text-transform:none}
+.sizes{display:flex;gap:8px;flex-wrap:wrap}.sizes button{border:2px solid var(--line);min-height:40px;padding:0 14px;font-weight:700}.sizes button.on{border-color:var(--head)}
+.sbox{position:fixed;top:0;left:0;right:0;z-index:60;background:var(--bg);padding:14px 18px;display:none;gap:10px;box-shadow:0 10px 30px #2b243322}.sbox.show{display:flex}
+.sbox input{flex:1;min-height:46px;border-radius:99px;border:2px solid var(--line);padding:0 16px;background:var(--card);color:var(--ink)}
+@media(max-width:640px){.modal.show{grid-template-columns:1fr}.modal .pic{min-height:240px}}
+</style>
+<div class="sbox" id="sbox"><input id="q2" type="search" aria-label="Qidirish"><button class="x" id="sx">✕</button></div>
+<div class="ov" id="ov"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+<aside class="drawer" id="drawer" aria-label="Savat">
+ <div class="dh"><h2 data-t="cart">savat</h2><button class="x" id="closeCart" aria-label="Yopish">✕</button></div>
+ <div class="dbody" id="cbody"></div>
+ <div class="dfoot" id="cfoot"></div>
+</aside>
+
+<script>
+{
+/* ================= SOZLAMALAR — o'zingiznikiga almashtiring ================= */
+const CFG={
+ telegram:"bunnygo_uz",          // buyurtmalar keladigan Telegram username (@ siz)
+ channel:"bunnygo_uz",           // Telegram kanal username
+ instagram:"bunnygo.uz",         // Instagram username
+ phone:"+998 90 000 00 00",
+ freeFrom:300000, delivery:25000
+};
+/* Mahsulotlar. c=ikonka, t=teglar (kategoriya/to'plam), p=narx, o=eski narx, s=o'lchamlar, n=yangi, b=ommabop */
+const P=[
+ {id:1,c:"body",t:"clo b02 body newb",uz:"Paxta bodi to'plami, 3 dona",ru:"Набор боди из хлопка, 3 шт",p:149000,a:"0–12 oy",s:"56 62 68 74 80",b:1,bg:"#EFE8F7"},
+ {id:2,c:"sleep",t:"clo b02 sleep",uz:"Tugmali uyqu kombinezoni",ru:"Слип на кнопках",p:119000,o:149000,a:"0–18 oy",s:"56 62 68 74 80 86",b:1,bg:"#E4F4F0"},
+ {id:3,c:"bag",t:"b02 sleep sbag",uz:"Uyqu qopi 2.5 TOG",ru:"Спальный мешок 2.5 TOG",p:289000,a:"0–24 oy",s:"0–6 6–18 18–36",b:1,bg:"#FDEBE3"},
+ {id:4,c:"toy",t:"toy b02 k28 u100",uz:"Yumshoq quyoncha 35 sm",ru:"Мягкий зайка 35 см",p:99000,a:"0+",n:1,b:1,bg:"#EFE8F7"},
+ {id:5,c:"baby",t:"b02 hyg newb u100",uz:"Antikolik butilka 260 ml",ru:"Бутылочка антиколик 260 мл",p:89000,a:"0+",bg:"#E4F4F0"},
+ {id:6,c:"hat",t:"clo winter k28 b02",uz:"Pomponli to'qima shapka",ru:"Вязаная шапка с помпоном",p:79000,o:99000,a:"1–5 yosh",s:"44 48 52",n:1,bg:"#FDEBE3"},
+ {id:7,c:"clo",t:"clo winter k28",uz:"Qishki kombinezon",ru:"Зимний комбинезон",p:459000,o:549000,a:"1–4 yosh",s:"86 92 98 104 110",b:1,bg:"#EFE8F7"},
+ {id:8,c:"shoe",t:"clo shoe k28",uz:"Yengil krossovka",ru:"Лёгкие кроссовки",p:219000,a:"2–6 yosh",s:"24 25 26 27 28 29 30",n:1,bg:"#E4F4F0"},
+ {id:9,c:"sleep",t:"clo sleep pj k28",uz:"Bolalar pijamasi, yulduzchali",ru:"Детская пижама со звёздами",p:139000,a:"2–8 yosh",s:"92 98 104 110 116 122",b:1,bg:"#EFE8F7"},
+ {id:10,c:"wood",t:"toy wood k28",uz:"Yog'och kubiklar, 30 dona",ru:"Деревянные кубики, 30 шт",p:129000,a:"1 yosh+",bg:"#FDEBE3"},
+ {id:11,c:"walk",t:"walk b02",uz:"Yengil sayr aravachasi",ru:"Лёгкая прогулочная коляска",p:1890000,o:2190000,a:"6 oy+",bg:"#E4F4F0"},
+ {id:12,c:"hyg",t:"hyg b02 u100",uz:"Bolalar shampuni 300 ml",ru:"Детский шампунь 300 мл",p:59000,a:"0+",bg:"#FDEBE3"},
+ {id:13,c:"school",t:"school k28",uz:"Ortopedik ryukzak",ru:"Ортопедический рюкзак",p:349000,o:399000,a:"6 yosh+",n:1,bg:"#EFE8F7"},
+ {id:14,c:"wood",t:"toy wood k28 u100",uz:"Yog'och piramida",ru:"Деревянная пирамидка",p:69000,a:"1 yosh+",n:1,bg:"#E4F4F0"},
+ {id:15,c:"body",t:"clo b02 newb",uz:"Yangi tug'ilgan to'plami, 5 buyum",ru:"Комплект для новорождённого, 5 предметов",p:249000,a:"0–3 oy",s:"50 56 62",n:1,b:1,bg:"#FDEBE3"},
+ {id:16,c:"shoe",t:"clo shoe winter k28",uz:"Issiq qishki etik",ru:"Тёплые зимние сапожки",p:329000,a:"2–6 yosh",s:"24 25 26 27 28 29 30",bg:"#EFE8F7"},
+ {id:17,c:"hyg",t:"hyg b02 u100",uz:"Nam salfetka 3×72",ru:"Влажные салфетки 3×72",p:49000,a:"0+",bg:"#E4F4F0"},
+ {id:18,c:"school",t:"school k28 u100",uz:"Rangli qalamlar, 24 ta",ru:"Цветные карандаши, 24 шт",p:39000,a:"3 yosh+",bg:"#FDEBE3"}
+];
+/* ============================================================================ */
+const k="#3a3442";
+const ICON={
+ clo:`<svg viewBox="0 0 100 100"><path d="M30 18 18 28l-8 18 14 6 6-10v42h40V42l6 10 14-6-8-18-12-10q-6 10-20 10T30 18z" fill="#F4A285" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="56" r="7" fill="#fff"/></svg>`,
+ body:`<svg viewBox="0 0 100 100"><path d="M36 14q14 10 28 0l18 12-8 16-8-4v30q0 14-16 16-16-2-16-16V38l-8 4-8-16z" fill="#fff" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M42 84h16" stroke="${k}" stroke-width="3"/><circle cx="44" cy="50" r="3" fill="#C3AED6"/><circle cx="56" cy="58" r="3" fill="#8ECBC0"/><circle cx="46" cy="66" r="3" fill="#F4A285"/></svg>`,
+ sleep:`<svg viewBox="0 0 100 100"><path d="M34 12 20 20 8 36l12 10 8-8v40h18V54h8v24h18V38l8 8 12-10-12-16-14-8q-6 10-16 10T34 12z" fill="#C3AED6" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M50 22v32" stroke="#fff" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><path d="M62 30a6 6 0 1 0 6 8 5 5 0 1 1-6-8z" fill="#fff"/></svg>`,
+ bag:`<svg viewBox="0 0 100 100"><path d="M36 10h28l6 14v52q0 14-20 14T30 76V24z" fill="#8ECBC0" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M30 24q20 8 40 0" stroke="${k}" stroke-width="3" fill="none"/><path d="M50 30v52" stroke="#fff" stroke-width="3"/><circle cx="40" cy="50" r="3" fill="#fff"/><circle cx="60" cy="62" r="3" fill="#fff"/></svg>`,
+ toy:`<svg viewBox="0 0 100 100"><ellipse cx="38" cy="26" rx="8" ry="20" fill="#C3AED6" stroke="${k}" stroke-width="3" transform="rotate(-10 38 26)"/><ellipse cx="62" cy="26" rx="8" ry="20" fill="#C3AED6" stroke="${k}" stroke-width="3" transform="rotate(10 62 26)"/><ellipse cx="50" cy="62" rx="30" ry="26" fill="#C3AED6" stroke="${k}" stroke-width="3"/><circle cx="40" cy="60" r="3.5" fill="${k}"/><circle cx="60" cy="60" r="3.5" fill="${k}"/><path d="M47 67h6l-3 4z" fill="${k}"/></svg>`,
+ baby:`<svg viewBox="0 0 100 100"><rect x="38" y="8" width="24" height="12" rx="6" fill="#F4A285"/><rect x="34" y="18" width="32" height="10" rx="3" fill="#C3AED6" stroke="${k}" stroke-width="2"/><rect x="30" y="28" width="40" height="62" rx="14" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M31 60h38v16a13 13 0 0 1-13 13H44a13 13 0 0 1-13-13z" fill="#E4F4F0"/><path d="M40 42h8M40 52h8" stroke="${k}" stroke-width="3"/></svg>`,
+ hyg:`<svg viewBox="0 0 100 100"><rect x="40" y="10" width="20" height="14" rx="4" fill="${k}"/><rect x="26" y="24" width="48" height="66" rx="16" fill="#8ECBC0" stroke="${k}" stroke-width="3"/><rect x="36" y="44" width="28" height="22" rx="6" fill="#fff"/><circle cx="74" cy="18" r="6" fill="#fff" stroke="${k}" stroke-width="2"/><circle cx="84" cy="32" r="4" fill="#fff" stroke="${k}" stroke-width="2"/></svg>`,
+ walk:`<svg viewBox="0 0 100 100"><path d="M20 30h50a14 14 0 0 1 14 14v6H20z" fill="#C3AED6" stroke="${k}" stroke-width="3"/><path d="M20 50h64q0 20-22 20H38q-18 0-18-20z" fill="#F4A285" stroke="${k}" stroke-width="3"/><path d="M20 30 10 18" stroke="${k}" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="80" r="8" fill="#fff" stroke="${k}" stroke-width="3"/><circle cx="70" cy="80" r="8" fill="#fff" stroke="${k}" stroke-width="3"/></svg>`,
+ school:`<svg viewBox="0 0 100 100"><rect x="34" y="12" width="32" height="18" rx="9" fill="none" stroke="${k}" stroke-width="4"/><rect x="20" y="24" width="60" height="66" rx="16" fill="#C3AED6" stroke="${k}" stroke-width="3"/><rect x="30" y="56" width="40" height="24" rx="8" fill="#F4A285" stroke="${k}" stroke-width="3"/><path d="M20 44h60" stroke="${k}" stroke-width="3"/></svg>`,
+ hat:`<svg viewBox="0 0 100 100"><circle cx="50" cy="16" r="10" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M18 70q0-44 32-44t32 44z" fill="#F4A285" stroke="${k}" stroke-width="3"/><rect x="14" y="66" width="72" height="18" rx="8" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M38 34v32M50 30v36M62 34v32" stroke="#E88D70" stroke-width="3"/></svg>`,
+ shoe:`<svg viewBox="0 0 100 100"><path d="M14 44q0-10 10-10h16l10 14 24 8q14 4 14 16v6H14z" fill="#8ECBC0" stroke="${k}" stroke-width="3" stroke-linejoin="round"/><path d="M12 74h78v8H12z" fill="#fff" stroke="${k}" stroke-width="3"/><path d="M44 52l6-4M50 58l6-4M56 62l6-3" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`,
+ wood:`<svg viewBox="0 0 100 100"><rect x="14" y="58" width="32" height="30" rx="4" fill="#F4A285" stroke="${k}" stroke-width="3"/><rect x="54" y="58" width="32" height="30" rx="4" fill="#8ECBC0" stroke="${k}" stroke-width="3"/><rect x="34" y="24" width="32" height="32" rx="4" fill="#C3AED6" stroke="${k}" stroke-width="3"/><text x="50" y="49" font-family="Fredoka,sans-serif" font-size="20" text-anchor="middle" fill="${k}">B</text></svg>`
+};
+/* To'plam plitkalari: f=filtr tegi */
+const TB=[{f:"sleep",i:"sleep",uz:"tungi kiyimlar",ru:"одежда для сна",bg:"#C3AED6"},{f:"body",i:"body",uz:"bodilar",ru:"боди",bg:"#E4F4F0"},{f:"sbag",i:"bag",uz:"uyqu qoplari",ru:"спальные мешки",bg:"#FDEBE3"},{f:"newb",i:"baby",uz:"yangi tug'ilganlar",ru:"новорождённым",bg:"#EFE8F7"},{f:"best",i:"toy",uz:"eng ko'p sotilgan",ru:"хиты продаж",bg:"#8ECBC0"},{f:"hyg",i:"hyg",uz:"gigiyena",ru:"гигиена",bg:"#F4A285"}];
+const TK=[{f:"winter",i:"hat",uz:"qishki kiyimlar",ru:"зимняя одежда",bg:"#FDEBE3"},{f:"shoe",i:"shoe",uz:"poyabzal",ru:"обувь",bg:"#C3AED6"},{f:"pj",i:"sleep",uz:"pijamalar",ru:"пижамы",bg:"#E4F4F0"},{f:"wood",i:"wood",uz:"yog'och o'yinchoqlar",ru:"деревянные игрушки",bg:"#EFE8F7"},{f:"school",i:"school",uz:"maktab",ru:"школа",bg:"#8ECBC0"},{f:"new",i:"clo",uz:"yangi kelganlar",ru:"новинки",bg:"#F4A285"}];
+const NAV=[{f:"sale",uz:"chegirma",ru:"скидки",cls:"sale"},{f:"b02",uz:"chaqaloqlar 0–2",ru:"малыши 0–2",sub:TB},{f:"k28",uz:"bolalar 2–8",ru:"дети 2–8",sub:TK},{f:"toy",uz:"o'yinchoqlar",ru:"игрушки"},{f:"winter",uz:"qishki",ru:"зима"},{f:"walk",uz:"sayr va avto",ru:"прогулка"},{f:"new",uz:"yangi",ru:"новинки"},{f:"best",uz:"eng ko'p sotilgan",ru:"хиты"}];
+const PILLS=[{f:"u100",uz:"100 000 so'mgacha",ru:"до 100 000 сум"},{f:"sleep",uz:"tungi kiyimlar",ru:"для сна"},{f:"shoe",uz:"poyabzal",ru:"обувь"},{f:"hyg",uz:"gigiyena",ru:"гигиена"},{f:"school",uz:"maktab",ru:"школа"}];
+const T={
+ topline:["Toshkent bo'ylab 1 kunda yetkazamiz · 300 000 so'mdan bepul","Доставка по Ташкенту за 1 день · бесплатно от 300 000 сум"],
+ cart:["savat","корзина"],h1:["yumshoq, qulay va mehr bilan tanlangan","мягкое, удобное и выбранное с любовью"],
+ lead:["Chaqaloqlar va 8 yoshgacha bo'lgan bolalar uchun kiyimlar, o'yinchoqlar va parvarish mahsulotlari.","Одежда, игрушки и товары для ухода для малышей и детей до 8 лет."],
+ btoy:["o'yinchoqlar","игрушки"],bclo:["kiyimlar","одежда"],bcol:["chaqaloqlar uchun mashhur to'plamlar","популярное для малышей"],kcol:["bolalar uchun mashhur to'plamlar","популярное для детей"],
+ sav:["mavsum chegirmalari","сезонные скидки"],pr1:["chegirmadagi mahsulotlar","товары со скидкой"],pr1b:["−20% gacha","до −20%"],pr2:["kichik sovg'alar","маленькие подарки"],pr2b:["100 000 so'mgacha","до 100 000 сум"],pr3:["qishga tayyormisiz?","готовы к зиме?"],pr3b:["qishki kiyimlar","зимняя одежда"],see:["ko'rish","смотреть"],
+ clr:["hammasini ko'rish","показать все"],s1:["mashhur","популярные"],s2:["arzonroq","дешевле"],s3:["qimmatroq","дороже"],
+ sample:["Mahsulotlar, narxlar va matnlar namuna — o'zingiznikiga almashtiring.","Товары, цены и тексты — образец, замените на свои."],
+ ft:["tinch uyqu uchun yumshoq pijamalar","мягкие пижамы для спокойного сна"],fp:["Nafas oladigan paxta matolar, bola terisiga yoqimli choklar va tez kiyiladigan tugmalar. Kechasi ham, kunduzi ham qulay.","Дышащий хлопок, мягкие швы и удобные кнопки. Комфортно и ночью, и днём."],fb:["tungi kiyimlarni ko'rish","смотреть одежду для сна"],
+ v1:["bepul yetkazish","бесплатная доставка"],v1s:["300 000 so'mdan ortiq buyurtmaga","при заказе от 300 000 сум"],v2:["14 kunda qaytarish","возврат 14 дней"],v2s:["yoqmasa, oson almashtiramiz","легко обменяем"],v3:["sovg'a qadoqlash","подарочная упаковка"],v3s:["buyurtmaga izohda yozing","укажите в комментарии"],v4:["naqd yoki karta","наличные или карта"],v4s:["qabul qilganda to'laysiz","оплата при получении"],
+ abt:["bunnygo haqida","о bunnygo"],ab1:["BunnyGo — ota-onalar uchun qulay onlayn do'kon. Har bir mahsulotni bola uchun xavfsizligi, sifati va qulayligiga qarab tanlaymiz.","BunnyGo — удобный онлайн-магазин для родителей. Каждый товар выбираем по безопасности, качеству и удобству для ребёнка."],
+ more:["batafsil","подробнее"],ab2:["Kiyimlarda yumshoq, nafas oladigan matolarni, o'yinchoqlarda yoshga mos va xavfsiz materiallarni afzal ko'ramiz. Savolingiz bo'lsa, Telegram orqali yozing — tanlashda yordam beramiz.","В одежде выбираем мягкие дышащие ткани, в игрушках — безопасные материалы по возрасту. Есть вопросы — пишите в Telegram, поможем с выбором."],
+ q1:["Yetkazib berish qancha vaqt oladi?","Сколько идёт доставка?"],a1:["Toshkent bo'ylab 1 kunda, viloyatlarga 2–4 kunda. 300 000 so'mdan ortiq buyurtmalar uchun bepul, qolganlariga 25 000 so'm.","По Ташкенту за 1 день, в регионы 2–4 дня. Бесплатно от 300 000 сум, иначе 25 000 сум."],
+ q2:["Qanday to'lash mumkin?","Как оплатить?"],a2:["Mahsulotni qabul qilganda naqd pul yoki karta orqali.","При получении — наличными или картой."],
+ q3:["Mahsulotni qaytarsa bo'ladimi?","Можно ли вернуть товар?"],a3:["Ha, ishlatilmagan va yorlig'i saqlangan mahsulotni 14 kun ichida qaytarish yoki almashtirish mumkin.","Да, неиспользованный товар с бирками можно вернуть или обменять в течение 14 дней."],
+ q4:["O'lchamni qanday tanlayman?","Как выбрать размер?"],a4:["Bolaning yoshi va bo'yini Telegramda yozing — mos o'lchamni maslahat beramiz.","Напишите в Telegram возраст и рост ребёнка — подскажем размер."],
+ j1:["telegram kanalimizga qo'shiling","подпишитесь на наш telegram"],j1p:["Yangi mahsulotlar, chegirmalar va maxsus takliflar birinchi bo'lib sizga.","Новинки, скидки и спецпредложения — первыми для вас."],j1b:["obuna bo'lish","подписаться"],
+ j2:["instagramda kuzating","мы в instagram"],j2p:["Yangi kolleksiyalar, kiyim kombinatsiyalari va mijozlarimiz suratlari.","Новые коллекции, образы и фото наших покупателей."],j2b:["instagram","instagram"],
+ ftag:["Chaqaloqlar va bolalar uchun onlayn do'kon.","Онлайн-магазин для малышей и детей."],help:["yordam","помощь"],fd:["Yetkazib berish","Доставка"],fr:["Qaytarish","Возврат"],fq:["Savol-javob","Вопросы и ответы"],expl:["do'kon","магазин"],n1:["chaqaloqlar (0–2)","малыши (0–2)"],n2:["bolalar (2–8)","дети (2–8)"],bests:["eng ko'p sotilganlar","хиты продаж"],
+ contact:["aloqa","контакты"],hrs:["Har kuni 09:00 – 21:00","Ежедневно 09:00 – 21:00"],city:["Toshkent, O'zbekiston","Ташкент, Узбекистан"],
+ add:["savatga qo'shish","в корзину"],added:["qo'shildi ✓","добавлено ✓"],sum:["so'm","сум"],empty:["Savat hozircha bo'sh","Корзина пока пуста"],none:["Hech narsa topilmadi","Ничего не найдено"],
+ goods:["Mahsulotlar","Товары"],dlv:["Yetkazish","Доставка"],free:["bepul","бесплатно"],total:["Jami","Итого"],
+ name:["Ismingiz","Ваше имя"],tel:["Telefon raqam","Номер телефона"],addr:["Manzil (tuman, ko'cha, uy)","Адрес (район, улица, дом)"],cmt:["Izoh (ixtiyoriy)","Комментарий (необязательно)"],
+ order:["buyurtma berish","оформить заказ"],fill:["Ism, telefon va manzilni to'ldiring","Заполните имя, телефон и адрес"],
+ ready:["Buyurtma tayyor! Telegramga yuborish uchun tugmani bosing:","Заказ готов! Нажмите, чтобы отправить в Telegram:"],send:["Telegramga yuborish","Отправить в Telegram"],copy:["matnni nusxalash","скопировать текст"],copied:["nusxalandi","скопировано"],orcall:["Yoki qo'ng'iroq qiling:","Или позвоните:"],
+ age:["Yosh","Возраст"],size:["O'lcham","Размер"],desc:["Bolalar uchun xavfsiz, sifatli materiallar. Toshkent bo'ylab 1 kunda, viloyatlarga 2–4 kunda yetkazamiz.","Безопасные качественные материалы. Доставка по Ташкенту за 1 день, в регионы 2–4 дня."],
+ region:["Toshkent shahri","г. Ташкент"],other:["Boshqa viloyat","Другой регион"],srch:["qidirish...","поиск..."],newo:["Yangi buyurtma","Новый заказ"],
+ quick:["tez qo'shish","быстро добавить"],sale:["chegirma","скидка"],nw:["yangi","новинка"],res:["qidiruv natijalari","результаты поиска"]
+};
+let L="uz",F="best",cart={},sel={};
+const $=s=>document.querySelector(s);
+const i2=()=>L==="uz"?0:1;
+const t=x=>T[x][i2()];
+const f=n=>n.toLocaleString("ru-RU").replace(/[\s,]/g," ")+" "+t("sum");
+const nm=o=>L==="uz"?o.uz:o.ru;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tg=(u,txt)=>"https://t.me/"+u+(txt?"?text="+encodeURIComponent(txt):"");
+try{cart=JSON.parse(localStorage.getItem("bg_cart")||"{}");L=localStorage.getItem("bg_lang")||"uz"}catch(e){}
+const save=()=>{try{localStorage.setItem("bg_cart",JSON.stringify(cart));localStorage.setItem("bg_lang",L)}catch(e){}};
+const allF=[...NAV,...TB,...TK,...PILLS];
+const label=x=>{const o=allF.find(a=>a.f===x);return o?nm(o):""};
+const match=(p,x)=>x==="sale"?!!p.o:x==="new"?!!p.n:x==="best"?!!p.b:x==="u100"?p.p<=100000:p.t.split(" ").includes(x);
+
+function texts(){
+ document.documentElement.lang=L;
+ document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t(el.dataset.t)});
+ $("#q").placeholder=t("srch");$("#q2").placeholder=t("srch");
+ $("#l-uz").classList.toggle("on",L==="uz");$("#l-ru").classList.toggle("on",L==="ru");
+ $("#fphone").textContent=CFG.phone;
+ $("#ftg").innerHTML='<a href="'+tg(CFG.telegram)+'">Telegram: @'+esc(CFG.telegram)+'</a>';
+ $("#tgCh").href=tg(CFG.channel);$("#igL").href="https://instagram.com/"+encodeURIComponent(CFG.instagram);
+}
+function statics(){
+ $("#nav").innerHTML=NAV.map(n=>'<li><button class="'+(n.cls||"")+'" data-f="'+n.f+'">'+nm(n)+'</button>'+(n.sub?'<div class="mega">'+n.sub.map(s=>'<button data-f="'+s.f+'">'+nm(s)+'</button>').join("")+'</div>':'')+'</li>').join("");
+ const tile=a=>'<button class="tile" style="background:'+a.bg+'" data-f="'+a.f+'">'+ICON[a.i]+'<div class="cap"><h3>'+nm(a)+'</h3><small>'+t("see")+'</small></div></button>';
+ $("#tb").innerHTML=TB.map(tile).join("");$("#tk").innerHTML=TK.map(tile).join("");
+ $("#pills").innerHTML=PILLS.map(p=>'<button class="pill" data-f="'+p.f+'">'+nm(p)+'</button>').join("");
+}
+function grid(){
+ const q=$("#q").value.trim().toLowerCase(),s=$("#sort").value;
+ let list=q?P.filter(p=>(p.uz+" "+p.ru).toLowerCase().includes(q)):P.filter(p=>!F||match(p,F));
+ if(s==="lo")list=[...list].sort((a,b)=>a.p-b.p);if(s==="hi")list=[...list].sort((a,b)=>b.p-a.p);
+ $("#ttl").textContent=q?t("res"):F?label(F):t("bests");
+ $("#clr").hidden=!(q||F!=="best");
+ $("#grid").innerHTML=list.length?list.map(p=>'<article class="card"><div class="pic" style="background:'+p.bg+'"><button style="position:absolute;inset:0;width:100%;border-radius:0" data-v="'+p.id+'" aria-label="'+esc(nm(p))+'"></button>'+(p.o?'<span class="tag">'+t("sale")+' −'+Math.round(100-p.p/p.o*100)+'%</span>':p.n?'<span class="tag n">'+t("nw")+'</span>':'')+ICON[p.c]+'<button class="quick" data-'+(p.s?'v':'a')+'="'+p.id+'">'+t("quick")+'</button></div><h3>'+esc(nm(p))+'</h3><div class="age">'+t("age")+': '+esc(p.a)+'</div><div class="price">'+(p.o?'<b class="sl">'+f(p.p)+'</b><s>'+f(p.o)+'</s>':'<b>'+f(p.p)+'</b>')+'</div></article>').join(""):'<div class="empty">'+t("none")+'</div>';
+}
+function setF(x){F=x;$("#q").value="";grid();$("#shop").scrollIntoView({behavior:"smooth"})}
+const key=(id,sz)=>sz?id+"|"+sz:String(id);
+function totals(){
+ const items=Object.entries(cart).map(([kk,q])=>{const [id,sz]=kk.split("|");return{kk,p:P.find(x=>x.id==id),sz,q}}).filter(x=>x.p);
+ const sub=items.reduce((s,x)=>s+x.p.p*x.q,0),d=sub>=CFG.freeFrom||!sub?0:CFG.delivery;
+ return{items,sub,d,tot:sub+d};
+}
+function drawCart(form=true){
+ const {items,sub,d,tot}=totals();
+ $("#cnt").textContent=items.reduce((s,x)=>s+x.q,0);
+ if(!items.length){$("#cbody").innerHTML='<div class="empty">'+t("empty")+'</div>';$("#cfoot").innerHTML="";return}
+ $("#cbody").innerHTML=items.map(({kk,p,sz,q})=>'<div class="li"><div class="mini" style="background:'+p.bg+'">'+ICON[p.c]+'</div><div><b>'+esc(nm(p))+'</b><div class="age">'+(sz?t("size")+": "+esc(sz)+" · ":"")+f(p.p)+'</div></div><div class="qty"><button data-m="'+esc(kk)+'" aria-label="−">−</button><b>'+q+'</b><button data-pl="'+esc(kk)+'" aria-label="+">+</button></div></div>').join("")+
+ (form?'<form class="co"><input id="fn" autocomplete="name" placeholder="'+t("name")+'"><input id="ft" type="tel" autocomplete="tel" placeholder="'+t("tel")+'" value="+998 "><select id="fr"><option>'+t("region")+'</option><option>'+t("other")+'</option></select><input id="fa" autocomplete="street-address" placeholder="'+t("addr")+'"><textarea id="fc" rows="2" placeholder="'+t("cmt")+'"></textarea><div class="err" id="er"></div></form>':'');
+ $("#cfoot").innerHTML='<div class="r"><span>'+t("goods")+'</span><span>'+f(sub)+'</span></div><div class="r"><span>'+t("dlv")+'</span><span>'+(d?f(d):t("free"))+'</span></div><div class="r tot"><span>'+t("total")+'</span><span>'+f(tot)+'</span></div><button class="cta" id="place">'+t("order")+'</button>';
+}
+function place(){
+ if(!$("#fn")){drawCart();return}
+ const n=$("#fn").value.trim(),ph=$("#ft").value.trim(),a=$("#fa").value.trim();
+ if(!n||ph.replace(/\D/g,"").length<9||!a){$("#er").textContent=t("fill");return}
+ const {items,d,tot}=totals();
+ const msg="🐰 BunnyGo — "+t("newo")+"\n\n"+items.map(({p,sz,q},i)=>(i+1)+". "+nm(p)+(sz?" ("+t("size")+" "+sz+")":"")+" × "+q+" = "+f(p.p*q)).join("\n")+"\n\n"+t("dlv")+": "+(d?f(d):t("free"))+"\n"+t("total")+": "+f(tot)+"\n\n"+t("name")+": "+n+"\n"+t("tel")+": "+ph+"\n"+$("#fr").value+", "+a+($("#fc").value.trim()?"\n"+t("cmt")+": "+$("#fc").value.trim():"");
+ $("#cfoot").innerHTML='<div class="done"><b>'+t("ready")+'</b><a class="tgb" href="'+tg(CFG.telegram,msg)+'" target="_blank" rel="noopener">'+t("send")+'</a><button class="cta l" id="cp" style="border:2px solid var(--line)">'+t("copy")+'</button><div>'+t("orcall")+' <a href="tel:'+CFG.phone.replace(/\s/g,"")+'"><b>'+esc(CFG.phone)+'</b></a></div></div>';
+ $("#cp").onclick=async()=>{try{await navigator.clipboard.writeText(msg);$("#cp").textContent=t("copied")}catch(e){}};
+}
+function view(id){
+ const p=P.find(x=>x.id==id),sz=p.s?p.s.split(" "):[];
+ sel[id]=sel[id]||sz[0];
+ $("#modal").innerHTML='<div class="pic" style="background:'+p.bg+'">'+(p.o?'<span class="tag">'+t("sale")+' −'+Math.round(100-p.p/p.o*100)+'%</span>':p.n?'<span class="tag n">'+t("nw")+'</span>':'')+ICON[p.c]+'</div><div class="mi"><div class="r"><span class="age">'+t("age")+': '+esc(p.a)+'</span><button class="x" id="mx" aria-label="Yopish">✕</button></div><h2>'+esc(nm(p))+'</h2><div class="price" style="font-size:20px">'+(p.o?'<b class="sl">'+f(p.p)+'</b><s>'+f(p.o)+'</s>':'<b>'+f(p.p)+'</b>')+'</div>'+(sz.length?'<div><div class="age" style="margin-bottom:6px">'+t("size")+'</div><div class="sizes">'+sz.map(z=>'<button data-sz="'+esc(z)+'" data-id="'+p.id+'" class="'+(z===sel[id]?'on':'')+'">'+esc(z)+'</button>').join("")+'</div></div>':'')+'<p style="margin:0">'+t("desc")+'</p><button class="cta" data-a="'+p.id+'">'+t("add")+'</button></div>';
+ $("#modal").classList.add("show");$("#ov").classList.add("show");
+}
+function close(){$("#modal").classList.remove("show");$("#drawer").classList.remove("show");$("#ov").classList.remove("show")}
+function openCart(){$("#modal").classList.remove("show");drawCart();$("#drawer").classList.add("show");$("#ov").classList.add("show")}
+function addTo(id,btn){const p=P.find(x=>x.id==id),kk=key(id,p.s?sel[id]||p.s.split(" ")[0]:"");cart[kk]=(cart[kk]||0)+1;save();drawCart(false);if(btn){const o=btn.textContent;btn.textContent=t("added");setTimeout(()=>{btn.textContent=o},900)}}
+function keep(){const v=["fn","ft","fa","fc","fr"].map(x=>$("#"+x)?.value);drawCart();if(v[0]!==undefined)["fn","ft","fa","fc","fr"].forEach((x,i)=>{if($("#"+x))$("#"+x).value=v[i]})}
+
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.f){e.preventDefault();b.blur();setF(b.dataset.f);return}
+ if(b.dataset.sz){sel[b.dataset.id]=b.dataset.sz;b.parentNode.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));return}
+ if(b.dataset.a){addTo(+b.dataset.a,b);return}
+ if(b.dataset.v){view(b.dataset.v);return}
+ if(b.dataset.pl){cart[b.dataset.pl]++;save();keep();return}
+ if(b.dataset.m){if(--cart[b.dataset.m]<=0)delete cart[b.dataset.m];save();keep();return}
+ if(b.id==="place"){e.preventDefault();place();return}
+ if(b.id==="mx"||b.id==="closeCart"){close();return}
+ if(b.id==="openCart"){openCart();return}
+ if(b.id==="clr"){F="";$("#q").value="";grid();return}
+ if(b.id==="mSearch"){$("#sbox").classList.add("show");$("#q2").focus();return}
+ if(b.id==="sx"){$("#sbox").classList.remove("show");return}
+ if(b.id==="l-uz"||b.id==="l-ru"){L=b.id.slice(2);save();texts();statics();grid();drawCart(false);return}
+});
+$("#ov").onclick=close;
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){close();$("#sbox").classList.remove("show")}});
+document.addEventListener("submit",e=>e.preventDefault());
+$("#q").addEventListener("input",grid);$("#sort").addEventListener("change",grid);
+$("#q2").addEventListener("input",()=>{$("#q").value=$("#q2").value;grid()});
+$("#q2").addEventListener("keydown",e=>{if(e.key==="Enter"){$("#sbox").classList.remove("show");$("#shop").scrollIntoView({behavior:"smooth"})}});
+$("#yr").textContent=new Date().getFullYear();
+texts();statics();grid();drawCart(false);
+}
+</script>
+</body>
+</html>
