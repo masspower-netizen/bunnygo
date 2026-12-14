@@ -100,6 +100,7 @@ nav.main li>button.sale{color:#d9714f}
     <path d="M150 420q150 40 300 0v18q-150 40-300 0z" fill="#F4A285"/>
     <text x="420" y="260" font-family="Fredoka" font-size="28" fill="#fff" opacity=".9">z</text><text x="445" y="228" font-family="Fredoka" font-size="38" fill="#fff" opacity=".9">z</text>
    </svg>
+   <img class="ph" src="https://images.pexels.com/photos/4887078/pexels-photo-4887078.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Плюшевый зайка в детской" onerror="this.remove()">
   </div>
  </div>
 </section>
@@ -109,8 +110,11 @@ nav.main li>button.sale{color:#d9714f}
 .tile{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3.4;display:block;width:100%;padding:0;text-align:left}
 .tile svg{position:absolute;left:50%;top:44%;width:46%;height:56%;transform:translate(-50%,-50%);transition:transform .25s}
 .tile:hover svg{transform:translate(-50%,-52%) scale(1.05)}
+.tile img.ph,.pic img.ph,.mini img.ph,.art img.ph,.fa img.ph{position:absolute;inset:0;left:0;top:0;width:100%;height:100%;object-fit:cover;transform:none;mix-blend-mode:normal;z-index:0}
+.card:hover .pic img.ph{transform:scale(1.04)}
+.tile:has(img.ph) .cap h3,.tile:has(img.ph) .cap small{background:#fff;padding:4px 12px;border-radius:99px;border:0}
 .tile img{position:absolute;left:50%;top:44%;width:56%;height:66%;object-fit:contain;transform:translate(-50%,-50%);mix-blend-mode:multiply}
-.tile .cap{position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:end;gap:8px}
+.tile .cap{z-index:1;position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:end;gap:8px}
 .tile h3{font-size:clamp(18px,2.2vw,24px);color:#2b2433}
 .tile small{font-size:12px;font-weight:800;text-transform:uppercase;color:#2b2433;border-bottom:2px solid #2b2433;flex:none}
 @media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile small{display:none}}
@@ -200,6 +204,7 @@ nav.main li>button.sale{color:#d9714f}
     <path d="M250 105v185" stroke="#F4A285" stroke-width="5" stroke-dasharray="2 22" stroke-linecap="round"/>
     <path d="M370 180a40 40 0 1 0 40 52 32 32 0 1 1-40-52z" fill="#FDF3D8"/>
    </svg>
+   <img class="ph" src="https://images.pexels.com/photos/10566197/pexels-photo-10566197.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Ребёнок в пижаме спит" onerror="this.remove()">
   </div>
  </div>
 </section>
@@ -276,7 +281,7 @@ footer p{margin:4px 0}footer a:hover{text-decoration:underline}
   <div><h4 data-t="expl">do'kon</h4><p><a href="#baby" data-t="n1">chaqaloqlar (0–2)</a></p><p><a href="#kids" data-t="n2">bolalar (2–8)</a></p><p><a href="#shop" data-t="bests">eng ko'p sotilganlar</a></p></div>
   <div><h4 data-t="contact">aloqa</h4><p id="fphone"></p><p id="ftg"></p><p data-t="hrs">Har kuni 09:00 – 21:00</p></div>
  </div>
- <div class="wrap copy"><span>© <span id="yr"></span> BunnyGo</span><span data-t="city">Toshkent, O'zbekiston</span></div>
+ <div class="wrap copy"><span>© <span id="yr"></span> BunnyGo</span><span><span data-t="city">Toshkent, O'zbekiston</span> · Фото: Pexels</span></div>
 </footer>
 
 <style>
@@ -337,20 +342,20 @@ const P=[
  {id:107,img:"img/white712.jpg",c:"clo",t:"clo tights k28 girl school",uz:"Paxta kolgotka, qizlar uchun, oq, 7–12 yosh",ru:"Хлопковые колготки для девочек 7–12 лет, белые",p:45000,o:50000,a:"7–12 yosh|7–12 лет",b:1},
  {id:108,img:"img/navy712.jpg",c:"clo",t:"clo tights k28 girl school",uz:"Paxta kolgotka, qizlar uchun, to'q ko'k, 7–12 yosh",ru:"Хлопковые колготки для девочек 7–12 лет, тёмно-синие",p:45000,o:50000,a:"7–12 yosh|7–12 лет"},
  /* --- Namuna mahsulotlar (vaqtincha, o'zingiznikiga almashtiring) --- */
- {id:1,c:"body",t:"clo b02 body newb",uz:"Paxta bodi to'plami, 3 dona",ru:"Набор боди из хлопка, 3 шт",p:149000,a:"0–12 oy|0–12 мес",s:"56|62|68|74|80",bg:"#EFE8F7",x:1},
- {id:2,c:"sleep",t:"clo b02 sleep",uz:"Tugmali uyqu kombinezoni",ru:"Слип на кнопках",p:119000,o:149000,a:"0–18 oy|0–18 мес",s:"56|62|68|74|80|86",bg:"#E4F4F0",x:1},
- {id:3,c:"bag",t:"b02 sleep sbag",uz:"Uyqu qopi 2.5 TOG",ru:"Спальный мешок 2.5 TOG",p:289000,a:"0–24 oy|0–24 мес",bg:"#FDEBE3",x:1},
- {id:4,c:"toy",t:"toy b02 k28 u100",uz:"Yumshoq quyoncha 35 sm",ru:"Мягкий зайка 35 см",p:99000,a:"0+|0+",n:1,bg:"#EFE8F7",x:1},
- {id:5,c:"baby",t:"b02 hyg newb u100",uz:"Antikolik butilka 260 ml",ru:"Бутылочка антиколик 260 мл",p:89000,a:"0+|0+",bg:"#E4F4F0",x:1},
- {id:6,c:"hat",t:"clo winter k28 b02 u100",uz:"Pomponli to'qima shapka",ru:"Вязаная шапка с помпоном",p:79000,o:99000,a:"1–5 yosh|1–5 лет",n:1,bg:"#FDEBE3",x:1},
- {id:7,c:"clo",t:"clo winter k28",uz:"Qishki kombinezon",ru:"Зимний комбинезон",p:459000,o:549000,a:"1–4 yosh|1–4 года",s:"86|92|98|104|110",bg:"#EFE8F7",x:1},
- {id:8,c:"shoe",t:"clo shoe k28",uz:"Yengil krossovka",ru:"Лёгкие кроссовки",p:219000,a:"2–6 yosh|2–6 лет",s:"24|25|26|27|28|29|30",n:1,bg:"#E4F4F0",x:1},
- {id:9,c:"sleep",t:"clo sleep pj k28",uz:"Bolalar pijamasi, yulduzchali",ru:"Детская пижама со звёздами",p:139000,a:"2–8 yosh|2–8 лет",s:"92|98|104|110|116|122",bg:"#EFE8F7",x:1},
- {id:10,c:"wood",t:"toy wood k28",uz:"Yog'och kubiklar, 30 dona",ru:"Деревянные кубики, 30 шт",p:129000,a:"1 yosh+|1 год+",bg:"#FDEBE3",x:1},
- {id:13,c:"school",t:"school k28",uz:"Ortopedik ryukzak",ru:"Ортопедический рюкзак",p:349000,o:399000,a:"6 yosh+|6 лет+",n:1,bg:"#EFE8F7",x:1},
- {id:14,c:"wood",t:"toy wood k28 u100",uz:"Yog'och piramida",ru:"Деревянная пирамидка",p:69000,a:"1 yosh+|1 год+",n:1,bg:"#E4F4F0",x:1},
- {id:16,c:"shoe",t:"clo shoe winter k28",uz:"Issiq qishki etik",ru:"Тёплые зимние сапожки",p:329000,a:"2–6 yosh|2–6 лет",s:"24|25|26|27|28|29|30",bg:"#EFE8F7",x:1},
- {id:17,c:"hyg",t:"hyg b02 u100",uz:"Nam salfetka 3×72",ru:"Влажные салфетки 3×72",p:49000,a:"0+|0+",bg:"#E4F4F0",x:1}
+ {id:1,ph:16681603,c:"body",t:"clo b02 body newb",uz:"Paxta bodi to'plami, 3 dona",ru:"Набор боди из хлопка, 3 шт",p:149000,a:"0–12 oy|0–12 мес",s:"56|62|68|74|80",bg:"#EFE8F7",x:1},
+ {id:2,ph:18329739,c:"sleep",t:"clo b02 sleep",uz:"Tugmali uyqu kombinezoni",ru:"Слип на кнопках",p:119000,o:149000,a:"0–18 oy|0–18 мес",s:"56|62|68|74|80|86",bg:"#E4F4F0",x:1},
+ {id:3,ph:4964228,c:"bag",t:"b02 sleep sbag",uz:"Uyqu qopi 2.5 TOG",ru:"Спальный мешок 2.5 TOG",p:289000,a:"0–24 oy|0–24 мес",bg:"#FDEBE3",x:1},
+ {id:4,ph:6182241,c:"toy",t:"toy b02 k28 u100",uz:"Yumshoq quyoncha 35 sm",ru:"Мягкий зайка 35 см",p:99000,a:"0+|0+",n:1,bg:"#EFE8F7",x:1},
+ {id:5,ph:374756,c:"baby",t:"b02 hyg newb u100",uz:"Antikolik butilka 260 ml",ru:"Бутылочка антиколик 260 мл",p:89000,a:"0+|0+",bg:"#E4F4F0",x:1},
+ {id:6,ph:744790,c:"hat",t:"clo winter k28 b02 u100",uz:"Pomponli to'qima shapka",ru:"Вязаная шапка с помпоном",p:79000,o:99000,a:"1–5 yosh|1–5 лет",n:1,bg:"#FDEBE3",x:1},
+ {id:7,ph:1849335,c:"clo",t:"clo winter k28",uz:"Qishki kombinezon",ru:"Зимний комбинезон",p:459000,o:549000,a:"1–4 yosh|1–4 года",s:"86|92|98|104|110",bg:"#EFE8F7",x:1},
+ {id:8,ph:267278,c:"shoe",t:"clo shoe k28",uz:"Yengil krossovka",ru:"Лёгкие кроссовки",p:219000,a:"2–6 yosh|2–6 лет",s:"24|25|26|27|28|29|30",n:1,bg:"#E4F4F0",x:1},
+ {id:9,ph:18820133,c:"sleep",t:"clo sleep pj k28",uz:"Bolalar pijamasi, yulduzchali",ru:"Детская пижама со звёздами",p:139000,a:"2–8 yosh|2–8 лет",s:"92|98|104|110|116|122",bg:"#EFE8F7",x:1},
+ {id:10,ph:3933037,c:"wood",t:"toy wood k28",uz:"Yog'och kubiklar, 30 dona",ru:"Деревянные кубики, 30 шт",p:129000,a:"1 yosh+|1 год+",bg:"#FDEBE3",x:1},
+ {id:13,ph:13198517,c:"school",t:"school k28",uz:"Ortopedik ryukzak",ru:"Ортопедический рюкзак",p:349000,o:399000,a:"6 yosh+|6 лет+",n:1,bg:"#EFE8F7",x:1},
+ {id:14,ph:6693332,c:"wood",t:"toy wood k28 u100",uz:"Yog'och piramida",ru:"Деревянная пирамидка",p:69000,a:"1 yosh+|1 год+",n:1,bg:"#E4F4F0",x:1},
+ {id:16,ph:5643183,c:"shoe",t:"clo shoe winter k28",uz:"Issiq qishki etik",ru:"Тёплые зимние сапожки",p:329000,a:"2–6 yosh|2–6 лет",s:"24|25|26|27|28|29|30",bg:"#EFE8F7",x:1},
+ {id:17,ph:6849421,c:"hyg",t:"hyg b02 u100",uz:"Nam salfetka 3×72",ru:"Влажные салфетки 3×72",p:49000,a:"0+|0+",bg:"#E4F4F0",x:1}
 ];
 /* ============================================================================ */
 const k="#3a3442";
@@ -369,8 +374,8 @@ const ICON={
  wood:`<svg viewBox="0 0 100 100"><rect x="14" y="58" width="32" height="30" rx="4" fill="#F4A285" stroke="${k}" stroke-width="3"/><rect x="54" y="58" width="32" height="30" rx="4" fill="#8ECBC0" stroke="${k}" stroke-width="3"/><rect x="34" y="24" width="32" height="32" rx="4" fill="#C3AED6" stroke="${k}" stroke-width="3"/><text x="50" y="49" font-family="Fredoka,sans-serif" font-size="20" text-anchor="middle" fill="${k}">B</text></svg>`
 };
 /* To'plam plitkalari: f=filtr tegi */
-const TB=[{f:"tights",img:"img/doll.jpg",uz:"kolgotkalar",ru:"колготки",bg:"#F7C3B1"},{f:"sleep",i:"sleep",uz:"tungi kiyimlar",ru:"одежда для сна",bg:"#C3AED6"},{f:"body",i:"body",uz:"bodilar",ru:"боди",bg:"#E4F4F0"},{f:"sbag",i:"bag",uz:"uyqu qoplari",ru:"спальные мешки",bg:"#FDEBE3"},{f:"newb",i:"baby",uz:"yangi tug'ilganlar",ru:"новорождённым",bg:"#EFE8F7"},{f:"hyg",i:"hyg",uz:"gigiyena",ru:"гигиена",bg:"#F4A285"}];
-const TK=[{f:"winter",i:"hat",uz:"qishki kiyimlar",ru:"зимняя одежда",bg:"#FDEBE3"},{f:"shoe",i:"shoe",uz:"poyabzal",ru:"обувь",bg:"#C3AED6"},{f:"girl",img:"img/love.jpg",uz:"qizlar uchun",ru:"для девочек",bg:"#E4F4F0"},{f:"wood",i:"wood",uz:"yog'och o'yinchoqlar",ru:"деревянные игрушки",bg:"#EFE8F7"},{f:"school",i:"school",uz:"maktab",ru:"школа",bg:"#8ECBC0"},{f:"boy",img:"img/penguin.jpg",uz:"o'g'il bolalar uchun",ru:"для мальчиков",bg:"#F4A285"}];
+const TB=[{f:"tights",img:"img/doll.jpg",uz:"kolgotkalar",ru:"колготки",bg:"#F7C3B1"},{f:"sleep",i:"sleep",ph:18820133,uz:"tungi kiyimlar",ru:"одежда для сна",bg:"#C3AED6"},{f:"body",i:"body",ph:16681603,uz:"bodilar",ru:"боди",bg:"#E4F4F0"},{f:"sbag",i:"bag",ph:4964228,uz:"uyqu qoplari",ru:"спальные мешки",bg:"#FDEBE3"},{f:"newb",i:"baby",ph:4858394,uz:"yangi tug'ilganlar",ru:"новорождённым",bg:"#EFE8F7"},{f:"hyg",i:"hyg",ph:6849421,uz:"gigiyena",ru:"гигиена",bg:"#F4A285"}];
+const TK=[{f:"winter",i:"hat",ph:1849335,uz:"qishki kiyimlar",ru:"зимняя одежда",bg:"#FDEBE3"},{f:"shoe",i:"shoe",ph:267278,uz:"poyabzal",ru:"обувь",bg:"#C3AED6"},{f:"girl",img:"img/love.jpg",uz:"qizlar uchun",ru:"для девочек",bg:"#E4F4F0"},{f:"wood",i:"wood",ph:6693327,uz:"yog'och o'yinchoqlar",ru:"деревянные игрушки",bg:"#EFE8F7"},{f:"school",i:"school",ph:13198525,uz:"maktab",ru:"школа",bg:"#8ECBC0"},{f:"boy",img:"img/penguin.jpg",uz:"o'g'il bolalar uchun",ru:"для мальчиков",bg:"#F4A285"}];
 const NAV=[{f:"sale",uz:"chegirma",ru:"скидки",cls:"sale"},{f:"tights",uz:"kolgotkalar",ru:"колготки"},{f:"b02",uz:"chaqaloqlar 0–2",ru:"малыши 0–2",sub:TB},{f:"k28",uz:"bolalar 2–8",ru:"дети 2–8",sub:TK},{f:"toy",uz:"o'yinchoqlar",ru:"игрушки"},{f:"winter",uz:"qishki",ru:"зима"},{f:"walk",uz:"sayr va avto",ru:"прогулка"},{f:"new",uz:"yangi",ru:"новинки"},{f:"best",uz:"eng ko'p sotilgan",ru:"хиты"}];
 const PILLS=[{f:"tights",uz:"kolgotkalar",ru:"колготки"},{f:"girl",uz:"qizlar uchun",ru:"для девочек"},{f:"boy",uz:"o'g'il bolalar uchun",ru:"для мальчиков"},{f:"u100",uz:"100 000 so'mgacha",ru:"до 100 000 сум"},{f:"sleep",uz:"tungi kiyimlar",ru:"для сна"},{f:"shoe",uz:"poyabzal",ru:"обувь"},{f:"hyg",uz:"gigiyena",ru:"гигиена"},{f:"school",uz:"maktab",ru:"школа"}];
 const T={
@@ -414,7 +419,9 @@ const tg=(u,txt)=>"https://t.me/"+u+(txt?"?text="+encodeURIComponent(txt):"");
 try{cart=JSON.parse(localStorage.getItem("bg_cart")||"{}");L=localStorage.getItem("bg_lang")||"ru"}catch(e){}
 const save=()=>{try{localStorage.setItem("bg_cart",JSON.stringify(cart));localStorage.setItem("bg_lang",L)}catch(e){}};
 const allF=[...NAV,...TB,...TK,...PILLS];
-const vis=p=>p.img?'<img src="'+p.img+'" alt="'+esc(nm(p))+'" loading="lazy">':ICON[p.c];
+const PX=(i,w)=>"https://images.pexels.com/photos/"+i+"/pexels-photo-"+i+".jpeg?auto=compress&cs=tinysrgb&w="+(w||800);
+const phi=i=>'<img class="ph" src="'+PX(i)+'" alt="" loading="lazy" onerror="this.remove()">';
+const vis=p=>p.ph?ICON[p.c]+phi(p.ph):p.img?'<img src="'+p.img+'" alt="'+esc(nm(p))+'" loading="lazy">':ICON[p.c];
 const ag=p=>p.a.split("|")[L==="uz"?0:1];
 const bgc=p=>p.bg||"#F6F2FA";
 const badge=p=>p.x?'<span class="tag">'+t("soon")+'</span>':p.o?'<span class="tag">'+t("sale")+' −'+Math.round(100-p.p/p.o*100)+'%</span>':p.n?'<span class="tag n">'+t("nw")+'</span>':"";
@@ -433,7 +440,7 @@ function texts(){
 }
 function statics(){
  $("#nav").innerHTML=NAV.map(n=>'<li><button class="'+(n.cls||"")+'" data-f="'+n.f+'">'+nm(n)+'</button>'+(n.sub?'<div class="mega">'+n.sub.map(s=>'<button data-f="'+s.f+'">'+nm(s)+'</button>').join("")+'</div>':'')+'</li>').join("");
- const tile=a=>'<button class="tile" style="background:'+a.bg+'" data-f="'+a.f+'">'+(a.img?'<img src="'+a.img+'" alt="" loading="lazy">':ICON[a.i])+'<div class="cap"><h3>'+nm(a)+'</h3><small>'+t("see")+'</small></div></button>';
+ const tile=a=>'<button class="tile" style="background:'+a.bg+'" data-f="'+a.f+'">'+(a.img?'<img src="'+a.img+'" alt="" loading="lazy">':ICON[a.i]+(a.ph?phi(a.ph):''))+'<div class="cap"><h3>'+nm(a)+'</h3><small>'+t("see")+'</small></div></button>';
  $("#tb").innerHTML=TB.map(tile).join("");$("#tk").innerHTML=TK.map(tile).join("");
  $("#pills").innerHTML=PILLS.map(p=>'<button class="pill" data-f="'+p.f+'">'+nm(p)+'</button>').join("");
 }
