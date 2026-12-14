@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--lav:#C3AED6;--lav2:#F3EEF9;--mint:#8ECBC0;--mint2:#E4F4F0;--peach:#F4A285;--peach2:#FDEBE3;--bg:#fff;--card:#fff;--ink:#4a4553;--head:#3a3442;--mute:#807a8a;--line:#eeeaf2;--plum:#6E5A8E}
+:root{color-scheme:light;--lav:#C3AED6;--lav2:#F3EEF9;--mint:#8ECBC0;--mint2:#E4F4F0;--peach:#F4A285;--peach2:#FDEBE3;--bg:#fff;--card:#fff;--ink:#53565A;--head:#3d3f44;--mute:#807a8a;--line:#eeeaf2;--plum:#6E5A8E}
 
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
@@ -81,7 +81,7 @@ nav.main li>button.sale{color:#d9714f}
   <div class="txt">
    <h1 data-t="h1">yumshoq, qulay va mehr bilan tanlangan</h1>
    <p data-t="lead">Chaqaloqlar va 8 yoshgacha bo'lgan bolalar uchun kiyimlar, o'yinchoqlar va parvarish mahsulotlari.</p>
-   <div class="row"><button class="cta" data-f="toy" data-t="btoy">o'yinchoqlar</button><button class="cta l" data-f="clo" data-t="bclo">kiyimlar</button></div>
+   <div class="row"><button class="cta" data-f="gift" data-t="btoy">o'yinchoqlar</button><button class="cta l" data-f="clo" data-t="bclo">kiyimlar</button></div>
   </div>
   <div class="art">
    <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Oy ostida uxlayotgan quyoncha">
@@ -117,8 +117,10 @@ nav.main li>button.sale{color:#d9714f}
 .tile img{position:absolute;left:50%;top:46%;width:86%;height:88%;object-fit:contain;transform:translate(-50%,-50%);mix-blend-mode:multiply}
 .tile .cap{z-index:1;position:absolute;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:end;gap:8px}
 .tile h3{font-size:clamp(18px,2.2vw,24px);color:#2b2433}
+.tile .from{display:block;font-style:normal;font-weight:800;font-size:13px;color:#2b2433;margin-top:4px}
 .tile small{font-size:12px;font-weight:800;text-transform:uppercase;color:#2b2433;border-bottom:2px solid #2b2433;flex:none}
-@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile small{display:none}}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile .from{display:block;font-style:normal;font-weight:800;font-size:13px;color:#2b2433;margin-top:4px}
+.tile small{display:none}}
 </style>
 <section class="wrap" id="baby">
  <h2 class="sh" data-t="bcol">chaqaloqlar uchun mashhur to'plamlar</h2>
@@ -140,7 +142,7 @@ nav.main li>button.sale{color:#d9714f}
  <h2 class="sh" data-t="sav">mavsum chegirmalari</h2>
  <div class="promos">
   <button class="promo" style="background:var(--peach)" data-f="sale"><span data-t="pr1">chegirmadagi mahsulotlar</span><b data-t="pr1b">−20% gacha</b><u data-t="see">ko'rish</u></button>
-  <button class="promo" style="background:var(--mint)" data-f="u100"><span data-t="pr2">kichik sovg'alar</span><b data-t="pr2b">100 000 so'mgacha</b><u data-t="see">ko'rish</u></button>
+  <button class="promo" style="background:var(--mint)" data-f="gift"><span data-t="pr2">kichik sovg'alar</span><b data-t="pr2b">100 000 so'mgacha</b><u data-t="see">ko'rish</u></button>
   <button class="promo" style="background:var(--lav)" data-f="winter"><span data-t="pr3">qishga tayyormisiz?</span><b data-t="pr3b">qishki kiyimlar</b><u data-t="see">ko'rish</u></button>
  </div>
  <div class="pills" id="pills"></div>
@@ -346,17 +348,24 @@ const P=[
  {id:1,ph:22484674,c:"body",t:"clo b02 body newb",uz:"Paxta bodi to'plami, 3 dona",ru:"Набор боди из хлопка, 3 шт",p:149000,a:"0–12 oy|0–12 мес",s:"56|62|68|74|80",bg:"#E3D6FB",x:1,b:1},
  {id:2,ph:18329739,c:"sleep",t:"clo b02 sleep",uz:"Tugmali uyqu kombinezoni",ru:"Слип на кнопках",p:119000,o:149000,a:"0–18 oy|0–18 мес",s:"56|62|68|74|80|86",bg:"#C9F1E4",x:1,b:1},
  {id:3,ph:16181658,c:"bag",t:"b02 sleep sbag",uz:"Uyqu qopi 2.5 TOG",ru:"Спальный мешок 2.5 TOG",p:289000,a:"0–24 oy|0–24 мес",bg:"#FFDCCB",x:1},
- {id:4,ph:6182241,c:"toy",t:"toy b02 k28 u100",uz:"Yumshoq quyoncha 35 sm",ru:"Мягкий зайка 35 см",p:99000,a:"0+|0+",n:1,bg:"#E3D6FB",x:1,b:1},
+ {id:4,ph:6182241,c:"toy",t:"toy b02 k28 u100 gift",uz:"Yumshoq quyoncha 35 sm",ru:"Мягкий зайка 35 см",p:99000,a:"0+|0+",n:1,bg:"#E3D6FB",x:1,b:1},
  {id:5,ph:374756,c:"baby",t:"b02 hyg newb u100",uz:"Antikolik butilka 260 ml",ru:"Бутылочка антиколик 260 мл",p:89000,a:"0+|0+",bg:"#C9F1E4",x:1},
- {id:6,ph:744790,c:"hat",t:"clo winter k28 b02 u100",uz:"Pomponli to'qima shapka",ru:"Вязаная шапка с помпоном",p:79000,o:99000,a:"1–5 yosh|1–5 лет",n:1,bg:"#FFDCCB",x:1},
+ {id:6,ph:744790,c:"hat",t:"clo winter k28 b02 u100 gift",uz:"Pomponli to'qima shapka",ru:"Вязаная шапка с помпоном",p:79000,o:99000,a:"1–5 yosh|1–5 лет",n:1,bg:"#FFDCCB",x:1},
  {id:7,ph:1849335,c:"clo",t:"clo winter k28",uz:"Qishki kombinezon",ru:"Зимний комбинезон",p:459000,o:549000,a:"1–4 yosh|1–4 года",s:"86|92|98|104|110",bg:"#E3D6FB",x:1,b:1},
  {id:8,ph:15844905,c:"shoe",t:"clo shoe k28",uz:"Yengil krossovka",ru:"Лёгкие кроссовки",p:219000,a:"2–6 yosh|2–6 лет",s:"24|25|26|27|28|29|30",n:1,bg:"#C9F1E4",x:1,b:1},
- {id:9,ph:18820133,c:"sleep",t:"clo sleep pj k28",uz:"Bolalar pijamasi, yulduzchali",ru:"Детская пижама со звёздами",p:139000,a:"2–8 yosh|2–8 лет",s:"92|98|104|110|116|122",bg:"#E3D6FB",x:1,b:1},
- {id:10,ph:3933037,c:"wood",t:"toy wood k28",uz:"Yog'och kubiklar, 30 dona",ru:"Деревянные кубики, 30 шт",p:129000,a:"1 yosh+|1 год+",bg:"#FFDCCB",x:1,b:1},
+ {id:9,ph:18820133,c:"sleep",t:"clo sleep pj k28 gift",uz:"Bolalar pijamasi, yulduzchali",ru:"Детская пижама со звёздами",p:139000,a:"2–8 yosh|2–8 лет",s:"92|98|104|110|116|122",bg:"#E3D6FB",x:1,b:1},
+ {id:10,ph:3933037,c:"wood",t:"toy wood k28 gift",uz:"Yog'och kubiklar, 30 dona",ru:"Деревянные кубики, 30 шт",p:129000,a:"1 yosh+|1 год+",bg:"#FFDCCB",x:1,b:1},
  {id:13,ph:13198517,c:"school",t:"school k28",uz:"Ortopedik ryukzak",ru:"Ортопедический рюкзак",p:349000,o:399000,a:"6 yosh+|6 лет+",n:1,bg:"#E3D6FB",x:1,b:1},
  {id:14,ph:7123083,c:"wood",t:"toy wood k28 u100",uz:"Yog'och piramida",ru:"Деревянная пирамидка",p:69000,a:"1 yosh+|1 год+",n:1,bg:"#C9F1E4",x:1},
  {id:16,ph:5643183,c:"shoe",t:"clo shoe winter k28",uz:"Issiq qishki etik",ru:"Тёплые зимние сапожки",p:329000,a:"2–6 yosh|2–6 лет",s:"24|25|26|27|28|29|30",bg:"#E3D6FB",x:1},
- {id:17,ph:25365224,c:"hyg",t:"hyg b02 u100",uz:"Nam salfetka 3×72",ru:"Влажные салфетки 3×72",p:49000,a:"0+|0+",bg:"#C9F1E4",x:1}
+ {id:17,ph:25365224,c:"hyg",t:"hyg b02 u100",uz:"Nam salfetka 3×72",ru:"Влажные салфетки 3×72",p:49000,a:"0+|0+",bg:"#C9F1E4",x:1},
+ {id:20,c:"baby",t:"b02 newb gift",uz:"Yangi tug'ilgan uchun sovg'a to'plami",ru:"Подарочный набор для новорождённого",p:289000,a:"0–3 oy|0–3 мес",n:1,bg:"#FFDCCB",x:1,b:1},
+ {id:21,c:"bag",t:"home b02 gift",uz:"To'qilgan bolalar pledi",ru:"Вязаный детский плед",p:179000,a:"0+|0+",bg:"#C9F1E4",x:1},
+ {id:22,c:"toy",t:"home toy gift",uz:"Quyoncha tungi chiroq",ru:"Ночник-зайка",p:149000,a:"0+|0+",n:1,bg:"#E3D6FB",x:1,b:1},
+ {id:23,c:"toy",t:"toy gift b02 k28",uz:"Yumshoq ayiqcha 30 sm",ru:"Мягкий мишка 30 см",p:119000,a:"0+|0+",bg:"#FFF0B8",x:1},
+ {id:24,c:"hat",t:"winter gift k28 b02",uz:"Shapka va qo'lqop to'plami",ru:"Набор шапка и варежки",p:99000,a:"1–5 yosh|1–5 лет",bg:"#FFDCCB",x:1},
+ {id:25,c:"sleep",t:"clo sleep pj k28 gift",uz:"Yangi yil pijamasi",ru:"Новогодняя пижама",p:159000,a:"2–8 yosh|2–8 лет",s:"92|98|104|110|116|122",n:1,bg:"#E3D6FB",x:1,b:1},
+ {id:26,c:"wood",t:"home toy wood",uz:"Yog'och tokcha-uycha",ru:"Деревянная полка-домик",p:259000,a:"0+|0+",bg:"#C9F1E4",x:1}
 ];
 /* ============================================================================ */
 const k="#3a3442";
@@ -377,14 +386,14 @@ const ICON={
 /* To'plam plitkalari: f=filtr tegi */
 const TB=[{f:"toy",i:"toy",ph:6182241,uz:"o'yinchoqlar",ru:"игрушки",bg:"#FFC9D6"},{f:"sleep",i:"sleep",ph:18820133,uz:"tungi kiyimlar",ru:"одежда для сна",bg:"#C9B5F5"},{f:"body",i:"body",ph:27788177,uz:"bodilar",ru:"боди",bg:"#9DE6D2"},{f:"sbag",i:"bag",ph:16181658,uz:"uyqu qoplari",ru:"спальные мешки",bg:"#FFE27A"},{f:"newb",i:"baby",ph:22484674,uz:"yangi tug'ilganlar",ru:"новорождённым",bg:"#A9D8FF"},{f:"hyg",i:"hyg",ph:25365224,uz:"gigiyena",ru:"гигиена",bg:"#FFBE9A"}];
 const TK=[{f:"winter",i:"hat",ph:1849335,uz:"qishki kiyimlar",ru:"зимняя одежда",bg:"#FFE27A"},{f:"shoe",i:"shoe",ph:15844905,uz:"poyabzal",ru:"обувь",bg:"#A9D8FF"},{f:"girl",i:"clo",ph:18746931,uz:"qizlar uchun",ru:"для девочек",bg:"#FFBE9A"},{f:"wood",i:"wood",ph:7123083,uz:"yog'och o'yinchoqlar",ru:"деревянные игрушки",bg:"#FFC9D6"},{f:"school",i:"school",ph:13198525,uz:"maktab",ru:"школа",bg:"#C9B5F5"},{f:"boy",i:"clo",ph:34043977,uz:"o'g'il bolalar uchun",ru:"для мальчиков",bg:"#9DE6D2"}];
-const NAV=[{f:"sale",uz:"chegirma",ru:"скидки",cls:"sale"},{f:"tights",uz:"kolgotkalar",ru:"колготки"},{f:"b02",uz:"chaqaloqlar 0–2",ru:"малыши 0–2",sub:TB},{f:"k28",uz:"bolalar 2–8",ru:"дети 2–8",sub:TK},{f:"toy",uz:"o'yinchoqlar",ru:"игрушки"},{f:"winter",uz:"qishki",ru:"зима"},{f:"walk",uz:"sayr va avto",ru:"прогулка"},{f:"new",uz:"yangi",ru:"новинки"},{f:"best",uz:"eng ko'p sotilgan",ru:"хиты"}];
+const NAV=[{f:"sale",uz:"chegirma",ru:"скидки",cls:"sale"},{f:"gift",uz:"yangi yil va sovg'alar",ru:"новый год и подарки"},{f:"b02",uz:"chaqaloqlar 0–2",ru:"малыши 0–2",sub:TB.concat([{f:"tights",uz:"kolgotkalar",ru:"колготки"}])},{f:"k28",uz:"bolalar 2–8",ru:"дети 2–8",sub:TK.concat([{f:"tights",uz:"kolgotkalar",ru:"колготки"}])},{f:"toy",uz:"o'yinchoqlar",ru:"игрушки"},{f:"winter",uz:"qishki kolleksiya",ru:"зимняя коллекция"},{f:"new",uz:"yangi",ru:"новинки"},{f:"home",uz:"bolalar xonasi",ru:"детская комната"},{f:"best",uz:"eng ko'p sotilgan",ru:"хиты"}];
 const PILLS=[{f:"girl",uz:"qizlar uchun",ru:"для девочек"},{f:"boy",uz:"o'g'il bolalar uchun",ru:"для мальчиков"},{f:"u100",uz:"100 000 so'mgacha",ru:"до 100 000 сум"},{f:"sleep",uz:"tungi kiyimlar",ru:"для сна"},{f:"shoe",uz:"poyabzal",ru:"обувь"},{f:"hyg",uz:"gigiyena",ru:"гигиена"},{f:"school",uz:"maktab",ru:"школа"}];
 const T={
  topline:["Toshkent bo'ylab 1 kunda yetkazamiz · 300 000 so'mdan bepul","Доставка по Ташкенту за 1 день · бесплатно от 300 000 сум"],
- cart:["savat","корзина"],h1:["yumshoq, qulay va mehr bilan tanlangan","мягкое, удобное и выбранное с любовью"],
- lead:["Chaqaloqlar va 8 yoshgacha bo'lgan bolalar uchun kiyimlar, o'yinchoqlar va parvarish mahsulotlari.","Одежда, игрушки и товары для ухода для малышей и детей до 8 лет."],
- btoy:["o'yinchoqlar","игрушки"],bclo:["kiyimlar","одежда"],bcol:["chaqaloqlar uchun mashhur to'plamlar","популярное для малышей"],kcol:["bolalar uchun mashhur to'plamlar","популярное для детей"],
- sav:["mavsum chegirmalari","сезонные скидки"],pr1:["chegirmadagi mahsulotlar","товары со скидкой"],pr1b:["−20% gacha","до −20%"],pr2:["kichik sovg'alar","маленькие подарки"],pr2b:["100 000 so'mgacha","до 100 000 сум"],pr3:["qishga tayyormisiz?","готовы к зиме?"],pr3b:["qishki kiyimlar","зимняя одежда"],see:["ko'rish","смотреть"],
+ cart:["savat","корзина"],h1:["qishni iliq qiladigan sovg'alar","подарки, которые согреют зиму"],
+ lead:["Chaqaloqlar va 8 yoshgacha bolalar uchun yangi yil kolleksiyasi: pijamalar, issiq kiyimlar, o'yinchoqlar va sovg'a to'plamlari.","Новогодняя коллекция для малышей и детей до 8 лет: пижамы, тёплая одежда, игрушки и подарочные наборы."],
+ btoy:["sovg'alar","подарки"],bclo:["kiyimlar","одежда"],bcol:["chaqaloqlar uchun mashhur to'plamlar","популярное для малышей"],kcol:["bolalar uchun mashhur to'plamlar","популярное для детей"],
+ sav:["mavsum chegirmalari","сезонные скидки"],pr1:["chegirmadagi mahsulotlar","товары со скидкой"],pr1b:["−20% gacha","до −20%"],pr2:["yangi yil sovg'alari","новогодние подарки"],pr2b:["79 000 so'mdan","от 79 000 сум"],pr3:["qishga tayyormisiz?","готовы к зиме?"],pr3b:["qishki kiyimlar","зимняя одежда"],see:["ko'rish","смотреть"],
  clr:["hammasini ko'rish","показать все"],s1:["mashhur","популярные"],s2:["arzonroq","дешевле"],s3:["qimmatroq","дороже"],
  sample:["Uzum Market'da 471 ta buyurtma · ★ 4.8 (133 ta sharh)","471 заказ на Uzum Market · ★ 4.8 (133 отзыва)"],
  ft:["tinch uyqu uchun yumshoq pijamalar","мягкие пижамы для спокойного сна"],fp:["Nafas oladigan paxta matolar, bola terisiga yoqimli choklar va tez kiyiladigan tugmalar. Kechasi ham, kunduzi ham qulay.","Дышащий хлопок, мягкие швы и удобные кнопки. Комфортно и ночью, и днём."],fb:["tungi kiyimlarni ko'rish","смотреть одежду для сна"],
@@ -407,7 +416,7 @@ const T={
  age:["Yosh","Возраст"],size:["O'lcham","Размер"],desc:["Bolalar uchun xavfsiz, sifatli materiallar. Toshkent bo'ylab 1 kunda, viloyatlarga 2–4 kunda yetkazamiz.","Безопасные качественные материалы. Доставка по Ташкенту за 1 день, в регионы 2–4 дня."],
  region:["Toshkent shahri","г. Ташкент"],other:["Boshqa viloyat","Другой регион"],srch:["qidirish...","поиск..."],newo:["Yangi buyurtma","Новый заказ"],
  soon:["tez kunda","скоро в продаже"],dchic:["Chic paxta kolgotkalari: 80% paxta, O'zbekistonda ishlab chiqarilgan. Bolaning terisiga yumshoq, kun bo'yi qulay.","Хлопковые колготки Chic: 80% хлопок, произведено в Узбекистане. Мягкие для детской кожи, удобные весь день."],trust:["Uzum Market'da 471 ta buyurtma · ★ 4.8 (133 ta sharh)","471 заказ на Uzum Market · ★ 4.8 (133 отзыва)"],
- quick:["tez qo'shish","быстро добавить"],sale:["chegirma","скидка"],nw:["yangi","новинка"],res:["qidiruv natijalari","результаты поиска"]
+ from:["","от"],quick:["tez qo'shish","быстро добавить"],sale:["chegirma","скидка"],nw:["yangi","новинка"],res:["qidiruv natijalari","результаты поиска"]
 };
 let L="ru",F="best",cart={},sel={};
 const $=s=>document.querySelector(s);
@@ -420,6 +429,7 @@ const tg=(u,txt)=>"https://t.me/"+u+(txt?"?text="+encodeURIComponent(txt):"");
 try{cart=JSON.parse(localStorage.getItem("bg_cart")||"{}");L=localStorage.getItem("bg_lang")||"ru"}catch(e){}
 const save=()=>{try{localStorage.setItem("bg_cart",JSON.stringify(cart));localStorage.setItem("bg_lang",L)}catch(e){}};
 const allF=[...NAV,...TB,...TK,...PILLS];
+const fromP=x=>{const l=P.filter(p=>match(p,x)).map(p=>p.p);return l.length?Math.min(...l):0};
 const PX=(i,w)=>"https://images.pexels.com/photos/"+i+"/pexels-photo-"+i+".jpeg?auto=compress&cs=tinysrgb&w="+(w||800);
 const phi=i=>'';
 const vis=p=>p.ph?ICON[p.c]+phi(p.ph):p.img?'<img src="'+p.img+'" alt="'+esc(nm(p))+'" loading="lazy">':ICON[p.c];
@@ -441,7 +451,7 @@ function texts(){
 }
 function statics(){
  $("#nav").innerHTML=NAV.map(n=>'<li><button class="'+(n.cls||"")+'" data-f="'+n.f+'">'+nm(n)+'</button>'+(n.sub?'<div class="mega">'+n.sub.map(s=>'<button data-f="'+s.f+'">'+nm(s)+'</button>').join("")+'</div>':'')+'</li>').join("");
- const tile=a=>'<button class="tile" style="background:'+a.bg+'" data-f="'+a.f+'">'+(a.img?'<img src="'+a.img+'" alt="" loading="lazy">':ICON[a.i]+(a.ph?phi(a.ph):''))+'<div class="cap"><h3>'+nm(a)+'</h3><small>'+t("see")+'</small></div></button>';
+ const tile=a=>'<button class="tile" style="background:'+a.bg+'" data-f="'+a.f+'">'+(a.img?'<img src="'+a.img+'" alt="" loading="lazy">':ICON[a.i]+(a.ph?phi(a.ph):''))+'<div class="cap"><div><h3>'+nm(a)+'</h3>'+(fromP(a.f)?'<em class="from">'+t("from")+' '+f(fromP(a.f))+'</em>':'')+'</div><small>'+t("see")+'</small></div></button>';
  $("#tb").innerHTML=TB.map(tile).join("");$("#tk").innerHTML=TK.map(tile).join("");
  $("#pills").innerHTML=PILLS.map(p=>'<button class="pill" data-f="'+p.f+'">'+nm(p)+'</button>').join("");
 }
