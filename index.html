@@ -7,6 +7,7 @@
 <meta name="claude:search" content="BunnyGo is an online store for baby and kids products: clothes, sleepwear, shoes, toys, baby care and school items, priced in so'm. Shoppers browse collections for babies 0–2 and kids 2–8, add items to a cart and send the order by Telegram. Soft minimal pastel look in lavender, mint and peach with a bunny logo, lowercase headings and a centered logo, in Uzbek and Russian.">
 <meta name="description" content="BunnyGo — chaqaloqlar va bolalar uchun kiyimlar, o'yinchoqlar, parvarish mahsulotlari. Toshkent va O'zbekiston bo'ylab yetkazib berish.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cellipse cx='20' cy='17' rx='7' ry='15' fill='%23C3AED6' transform='rotate(-12 20 17)'/%3E%3Cellipse cx='38' cy='16' rx='6.5' ry='15' fill='%23C3AED6' transform='rotate(8 38 16)'/%3E%3Cellipse cx='29' cy='40' rx='22' ry='18' fill='%23C3AED6'/%3E%3Ccircle cx='21' cy='38' r='2.6' fill='%232b2433'/%3E%3Ccircle cx='37' cy='38' r='2.6' fill='%232b2433'/%3E%3Cpath d='M26.5 43h5l-2.5 3z' fill='%232b2433'/%3E%3C/svg%3E">
+<script src="/rekvizit.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -273,6 +274,7 @@ nav.main li>button.sale{color:#d9714f}
 footer{background:var(--lav2);padding-block:44px 26px;font-size:15px}
 .fg{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:24px}
 footer h4{margin:0 0 10px;font:500 20px Fredoka,sans-serif;text-transform:lowercase;color:var(--head)}
+.rx{color:#d9714f;font-weight:700}
 footer p{margin:4px 0}footer a:hover{text-decoration:underline}
 .copy{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
 @media(max-width:760px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -280,11 +282,11 @@ footer p{margin:4px 0}footer a:hover{text-decoration:underline}
 <footer>
  <div class="wrap fg">
   <div><a class="logo" href="#top" style="justify-content:flex-start;font-size:28px"><span>Bunny<b>Go</b></span></a><p data-t="ftag">Chaqaloqlar va bolalar uchun onlayn do'kon.</p><p>bunnygo.uz</p></div>
-  <div><h4 data-t="help">yordam</h4><p><a href="#faq" data-t="fd">Yetkazib berish</a></p><p><a href="#faq" data-t="fr">Qaytarish</a></p><p><a href="#faq" data-t="fq">Savol-javob</a></p></div>
+  <div><h4 data-t="help">yordam</h4><p><a href="#faq" data-t="fd">Yetkazib berish</a></p><p><a href="/vozvrat" data-t="fr">Qaytarish</a></p><p><a href="#faq" data-t="fq">Savol-javob</a></p><p><a href="/oferta" data-t="fo">Ommaviy oferta</a></p></div>
   <div><h4 data-t="expl">do'kon</h4><p><a href="#baby" data-t="n1">chaqaloqlar (0–2)</a></p><p><a href="#kids" data-t="n2">bolalar (2–8)</a></p><p><a href="#shop" data-t="bests">eng ko'p sotilganlar</a></p></div>
-  <div><h4 data-t="contact">aloqa</h4><p id="fphone"></p><p id="ftg"></p><p data-t="hrs">Har kuni 09:00 – 21:00</p></div>
+  <div><h4 data-t="contact">aloqa</h4><p id="fphone"></p><p id="ftg"></p><p data-t="hrs">Har kuni 09:00 – 21:00</p><p><a href="/kontakty" data-t="fk">Kontaktlar va rekvizitlar</a></p></div>
  </div>
- <div class="wrap copy"><span>© <span id="yr"></span> BunnyGo</span><span><span data-t="city">Toshkent, O'zbekiston</span></span></div>
+ <div class="wrap copy"><span>© <span id="yr"></span> BunnyGo<span data-ropt="fio"> · <span data-t="ip">YTT</span> <span data-r="fio"></span></span><span data-ropt="inn">, <span data-t="inn">STIR</span> <span data-r="inn"></span></span></span><span><span data-t="city">Toshkent, O'zbekiston</span></span></div>
 </footer>
 
 <style>
@@ -332,6 +334,7 @@ const CFG={
  phone:"+998 90 329 72 29",         // masalan "+998 90 123 45 67"
  uzum:"",          // Uzum Market do'kon havolasi (ixtiyoriy)
  freeFrom:300000, delivery:25000
+ /* F.I.Sh., STIR, hisob raqam, MFO — rekvizit.js faylida (oferta/qaytarish/kontaktlar sahifalari) */
 };
 /* Mahsulotlar. c=ikonka, t=teglar (kategoriya/to'plam), p=narx, o=eski narx, s=o'lchamlar, n=yangi, b=ommabop */
 const P=[
@@ -406,7 +409,7 @@ const T={
  q4:["O'lchamni qanday tanlayman?","Как выбрать размер?"],a4:["Bolaning yoshi va bo'yini Telegramda yozing — mos o'lchamni maslahat beramiz.","Напишите в Telegram возраст и рост ребёнка — подскажем размер."],
  j1:["telegram kanalimizga qo'shiling","подпишитесь на наш telegram"],j1p:["Yangi mahsulotlar, chegirmalar va maxsus takliflar birinchi bo'lib sizga.","Новинки, скидки и спецпредложения — первыми для вас."],j1b:["obuna bo'lish","подписаться"],
  j2:["instagramda kuzating","мы в instagram"],j2p:["Yangi kolleksiyalar, kiyim kombinatsiyalari va mijozlarimiz suratlari.","Новые коллекции, образы и фото наших покупателей."],j2b:["instagram","instagram"],
- ftag:["Chaqaloqlar va bolalar uchun onlayn do'kon.","Онлайн-магазин для малышей и детей."],help:["yordam","помощь"],fd:["Yetkazib berish","Доставка"],fr:["Qaytarish","Возврат"],fq:["Savol-javob","Вопросы и ответы"],expl:["do'kon","магазин"],n1:["chaqaloqlar (0–2)","малыши (0–2)"],n2:["bolalar (2–8)","дети (2–8)"],bests:["eng ko'p sotilganlar","хиты продаж"],
+ ftag:["Chaqaloqlar va bolalar uchun onlayn do'kon.","Онлайн-магазин для малышей и детей."],help:["yordam","помощь"],fd:["Yetkazib berish","Доставка"],fr:["Qaytarish","Возврат"],fq:["Savol-javob","Вопросы и ответы"],fo:["Ommaviy oferta","Публичная оферта"],fk:["Kontaktlar va rekvizitlar","Контакты и реквизиты"],ip:["YTT","ИП"],inn:["STIR","ИНН"],expl:["do'kon","магазин"],n1:["chaqaloqlar (0–2)","малыши (0–2)"],n2:["bolalar (2–8)","дети (2–8)"],bests:["eng ko'p sotilganlar","хиты продаж"],
  contact:["aloqa","контакты"],hrs:["Har kuni 09:00 – 21:00","Ежедневно 09:00 – 21:00"],city:["Toshkent, O'zbekiston","Ташкент, Узбекистан"],
  add:["savatga qo'shish","в корзину"],added:["qo'shildi ✓","добавлено ✓"],sum:["so'm","сум"],empty:["Savat hozircha bo'sh","Корзина пока пуста"],none:["Hech narsa topilmadi","Ничего не найдено"],
  goods:["Mahsulotlar","Товары"],dlv:["Yetkazish","Доставка"],free:["bepul","бесплатно"],total:["Jami","Итого"],
