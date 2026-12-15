@@ -26,13 +26,13 @@
 </div>
 <h2>Реквизиты</h2>
 <div class="box"><table>
-<tr><td>Продавец</td><td>Индивидуальный предприниматель <span data-r="fio"></span></td></tr>
-<tr><td>ИНН (STIR)</td><td><span data-r="inn"></span></td></tr>
-<tr><td>Свидетельство о регистрации</td><td><span data-r="reg"></span></td></tr>
-<tr><td>Адрес</td><td><span data-r="address"></span></td></tr>
-<tr><td>Расчётный счёт</td><td><span data-r="account"></span></td></tr>
-<tr><td>Банк</td><td><span data-r="bank"></span></td></tr>
-<tr><td>МФО</td><td><span data-r="mfo"></span></td></tr>
+<tr data-ropt="fio"><td>Продавец</td><td>Индивидуальный предприниматель <span data-r="fio"></span></td></tr>
+<tr data-ropt="inn"><td>ИНН (STIR)</td><td><span data-r="inn"></span></td></tr>
+<tr data-ropt="reg"><td>Свидетельство о регистрации</td><td><span data-r="reg"></span></td></tr>
+<tr data-ropt="address"><td>Адрес</td><td><span data-r="address"></span></td></tr>
+<tr data-ropt="account"><td>Расчётный счёт</td><td><span data-r="account"></span></td></tr>
+<tr data-ropt="account"><td>Банк</td><td><span data-r="bank"></span></td></tr>
+<tr data-ropt="mfo"><td>МФО</td><td><span data-r="mfo"></span></td></tr>
 <tr><td>Телефон</td><td><a data-rtel href="#"><span data-r="phone"></span></a></td></tr>
 <tr><td>Telegram</td><td><a data-rtg href="#">написать в Telegram</a></td></tr>
 <tr data-rmailrow><td>E-mail</td><td><a data-rmail href="#"><span data-r="email"></span></a></td></tr>
@@ -40,6 +40,6 @@
 </table></div>
 <a class="back" href="/">← в магазин</a>
 </main>
-<footer><div class="wrap"><span>© <span id="yr"></span> BunnyGo · ИП <span data-r="fio"></span>, ИНН <span data-r="inn"></span></span><span><a href="/oferta">Оферта</a><a href="/vozvrat">Возврат</a><a href="/kontakty">Контакты</a></span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> BunnyGo<span data-ropt="fio"> · ИП <span data-r="fio"></span></span><span data-ropt="inn">, ИНН <span data-r="inn"></span></span></span><span><a href="/oferta">Оферта</a><a href="/vozvrat">Возврат</a><a href="/kontakty">Контакты</a></span></div></footer>
 </body>
 </html>
